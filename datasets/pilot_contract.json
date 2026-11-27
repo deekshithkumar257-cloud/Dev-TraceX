@@ -1,0 +1,54 @@
+{
+  "pilot_metadata": {
+    "platform": "Trace X / EventLens",
+    "version": "2.5.0",
+    "status": "Limited Authorized Controlled Pilot",
+    "evaluation_mode": "Defensive Telemetry Correlation Sandbox",
+    "disclaimer": "Trace X generates investigation hypotheses and heuristic leads based on observed telemetry. It does not provide mathematical proof of compromise. Absence of an alert does not establish safety."
+  },
+  "operational_boundaries": {
+    "intended_users": [
+      "Authorized SOC Tier 1/2 Triage Analysts",
+      "Defensive Cybersecurity Incident Responders",
+      "Forensic Telemetry Evaluators"
+    ],
+    "permitted_data_sources": [
+      "Synthetic structured CSV/JSON audit logs",
+      "Authorized sanitized operating system authentication events",
+      "Anonymized network connection telemetry (NetFlow/Firewall sessions)"
+    ],
+    "prohibited_data_sources": [
+      "Unredacted production credentials or secrets",
+      "Personally Identifiable Information (PII) without explicit authorization",
+      "Live production sensor taps without containment gating"
+    ],
+    "authorization_requirement": "Strict local single-seat authorization. No multi-tenant cloud exposure without external authentication gateway.",
+    "deployment_environment": "Dedicated local workstation or isolated private subnet VM",
+    "network_exposure": "Loopback (127.0.0.1) only. Public ingress forbidden.",
+    "expected_concurrent_users": 1,
+    "maximum_tested_import_size_bytes": 52428800,
+    "maximum_tested_import_records": 10000,
+    "supported_file_formats": [
+      "JSON array of event objects",
+      "JSON object containing 'events' or 'logs' list",
+      "CSV with standard telemetry headers (timestamp, user, host, event_type, action)"
+    ],
+    "maximum_query_export_scope_events": 5000,
+    "retention_period_days": "Configurable (default: 30 days)",
+    "backup_location": "backend/eventlens_backup.db and timestamped snapshots in backup directory",
+    "playbook_mode": "SIMULATION ONLY. No real containment commands dispatched to production endpoints."
+  },
+  "known_detection_gaps": [
+    "Attacks distributed across multiple unrecorded IP addresses below rule frequency thresholds",
+    "Sub-threshold credential spraying below 3 attempts per 15-minute window",
+    "Attacks utilizing non-standard administrative ports without distinct event_type markers",
+    "Living-off-the-land techniques without endpoint process execution logging"
+  ],
+  "recovery_procedure": [
+    "Step 1: Terminate stuck backend/frontend processes",
+    "Step 2: Verify database file integrity via sqlite3 integrity_check",
+    "Step 3: If corrupted, restore from most recent eventlens_backup.db snapshot",
+    "Step 4: Launch using start_eventlens.bat or TraceX.bat",
+    "Step 5: Verify readiness probe at http://127.0.0.1:8001/api/ready"
+  ]
+}

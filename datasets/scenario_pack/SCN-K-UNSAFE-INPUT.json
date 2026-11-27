@@ -1,0 +1,28 @@
+[
+  {
+    "id": "scn-k-01",
+    "timestamp": "2026-11-20T18:00:00Z",
+    "category": "SYSTEM",
+    "event_type": "process",
+    "user": "<script>alert('xss')</script>",
+    "source_ip": "10.0.0.1",
+    "host": "WS-SAFE",
+    "action": "executed",
+    "severity_score": 3.0,
+    "status": "success",
+    "raw_log": "=cmd|' /C calc'!A0 <img src=x onerror=alert(1)>"
+  },
+  {
+    "id": "scn-k-02",
+    "timestamp": "2026-11-20T18:01:00Z",
+    "category": "SYSTEM",
+    "event_type": "process",
+    "user": "@SUM(1+1)*cmd",
+    "source_ip": "10.0.0.1",
+    "host": "WS-SAFE",
+    "action": "executed",
+    "severity_score": 3.0,
+    "status": "success",
+    "raw_log": "Standard log with long string AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "scn-i-01",
+    "timestamp": "2026-11-20T16:01:00Z",
+    "category": "AUTHENTICATION",
+    "event_type": "failed_login",
+    "user": "retry_account",
+    "source_ip": "10.0.8.8",
+    "host": "WS-RETRY",
+    "action": "failed",
+    "severity_score": 5.0,
+    "status": "failure",
+    "raw_log": "Retry test failure 1"
+  },
+  {
+    "id": "scn-i-02",
+    "timestamp": "2026-11-20T16:02:00Z",
+    "category": "AUTHENTICATION",
+    "event_type": "failed_login",
+    "user": "retry_account",
+    "source_ip": "10.0.8.8",
+    "host": "WS-RETRY",
+    "action": "failed",
+    "severity_score": 5.0,
+    "status": "failure",
+    "raw_log": "Retry test failure 2"
+  },
+  {
+    "id": "scn-i-03",
+    "timestamp": "2026-11-20T16:03:00Z",
+    "category": "AUTHENTICATION",
+    "event_type": "failed_login",
+    "user": "retry_account",
+    "source_ip": "10.0.8.8",
+    "host": "WS-RETRY",
+    "action": "failed",
+    "severity_score": 5.0,
+    "status": "failure",
+    "raw_log": "Retry test failure 3"
+  }
+]

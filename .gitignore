@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+coverage/
+htmlcov/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Environment & Logs
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.bak
+
+# Local Runtime Databases (preserved locally, never committed)
+backend/eventlens.db
+backend/eventlens_backup.db
+data/*.db
+
+# Oversized Reproducible Datasets & Generated Output (>25 MB / regenerated)
+# Obtain official MITRE ATT&CK STIX 2.1 bundle via: python backend/download_mitre_stix.py
+datasets/enterprise-attack-official.json
+output/trace_x_test_30mb.csv
+output/*.pdf

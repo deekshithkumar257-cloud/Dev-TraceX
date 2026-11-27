@@ -1,0 +1,44 @@
+[
+  {
+    "id": "scn-g-01",
+    "timestamp": "2026-11-20T14:11:00Z",
+    "category": "AUTHENTICATION",
+    "event_type": "failed_login",
+    "user": "sparse_user",
+    "source_ip": null,
+    "host": null,
+    "dest_host": null,
+    "action": "failed",
+    "severity_score": 4.5,
+    "status": "failure",
+    "raw_log": "Sparse auth failure 1"
+  },
+  {
+    "id": "scn-g-02",
+    "timestamp": "2026-11-20T14:12:00Z",
+    "category": "AUTHENTICATION",
+    "event_type": "failed_login",
+    "user": "sparse_user",
+    "source_ip": null,
+    "host": null,
+    "dest_host": null,
+    "action": "failed",
+    "severity_score": 4.5,
+    "status": "failure",
+    "raw_log": "Sparse auth failure 2"
+  },
+  {
+    "id": "scn-g-03",
+    "timestamp": "2026-11-20T14:13:00Z",
+    "category": "AUTHENTICATION",
+    "event_type": "failed_login",
+    "user": "sparse_user",
+    "source_ip": null,
+    "host": null,
+    "dest_host": null,
+    "action": "failed",
+    "severity_score": 4.5,
+    "status": "failure",
+    "raw_log": "Sparse auth failure 3"
+  }
+]

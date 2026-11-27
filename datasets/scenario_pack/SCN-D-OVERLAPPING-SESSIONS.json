@@ -1,0 +1,46 @@
+[
+  {
+    "id": "scn-d-01",
+    "timestamp": "2026-11-20T11:00:00Z",
+    "category": "AUTHENTICATION",
+    "event_type": "successful_login",
+    "user": "operator_a",
+    "source_ip": "10.0.1.10",
+    "host": "JUMPBOX-01",
+    "dest_host": "JUMPBOX-01",
+    "action": "success",
+    "severity_score": 2.0,
+    "status": "success",
+    "raw_log": "Session open for operator_a on JUMPBOX-01"
+  },
+  {
+    "id": "scn-d-02",
+    "timestamp": "2026-11-20T11:05:00Z",
+    "category": "AUTHENTICATION",
+    "event_type": "successful_login",
+    "user": "operator_b",
+    "source_ip": "10.0.1.20",
+    "host": "JUMPBOX-01",
+    "dest_host": "JUMPBOX-01",
+    "action": "success",
+    "severity_score": 2.0,
+    "status": "success",
+    "raw_log": "Session open for operator_b on JUMPBOX-01"
+  },
+  {
+    "id": "scn-d-03",
+    "timestamp": "2026-11-20T11:10:00Z",
+    "category": "NETWORK",
+    "event_type": "data_transfer",
+    "user": "operator_b",
+    "source_ip": "10.0.1.20",
+    "dest_ip": "10.0.2.100",
+    "host": "JUMPBOX-01",
+    "dest_host": "BACKUP-STORAGE",
+    "bytes_out": 2000,
+    "action": "allowed",
+    "severity_score": 2.5,
+    "status": "success",
+    "raw_log": "File transfer by operator_b"
+  }
+]

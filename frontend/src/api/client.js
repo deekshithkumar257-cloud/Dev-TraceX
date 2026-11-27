@@ -1,0 +1,282 @@
+const API_BASE = '/api';
+
+export const apiClient = {
+  async getHealth() {
+    const res = await fetch(`${API_BASE}/health`);
+    return res.json();
+  },
+
+  async getStats() {
+    const res = await fetch(`${API_BASE}/stats`);
+    if (!res.ok) throw new Error('Failed to fetch SOC stats');
+    return res.json();
+  },
+
+  async getEvents({ category, severityMin, search, limit = 500 } = {}) {
+    const params = new URLSearchParams();
+    if (category && category !== 'ALL') params.append('category', category);
+    if (severityMin !== undefined && severityMin !== null) params.append('severity_min', severityMin);
+    if (search) params.append('search', search);
+    params.append('limit', limit);
+
+    const res = await fetch(`${API_BASE}/events?${params.toString()}`);
+    if (!res.ok) throw new Error('Failed to fetch events');
+    return res.json();
+  },
+
+  async getScatterEvents({ category, severityMin, search } = {}) {
+    const params = new URLSearchParams();
+    if (category && category !== 'ALL') params.append('category', category);
+    if (severityMin !== undefined && severityMin !== null) params.append('severity_min', severityMin);
+    if (search) params.append('search', search);
+
+    const res = await fetch(`${API_BASE}/events/scatter?${params.toString()}`);
+    if (!res.ok) throw new Error('Failed to fetch scatter points');
+    return res.json();
+  },
+
+  async getEventById(eventId) {
+    const res = await fetch(`${API_BASE}/events/${eventId}`);
+    if (!res.ok) throw new Error(`Event ${eventId} not found`);
+    return res.json();
+  },
+
+  async getAlerts() {
+    const res = await fetch(`${API_BASE}/alerts`);
+    if (!res.ok) throw new Error('Failed to fetch alerts');
+    return res.json();
+  },
+
+  async getAlertById(alertId) {
+    const res = await fetch(`${API_BASE}/alerts/${alertId}`);
+    if (!res.ok) throw new Error(`Alert ${alertId} not found`);
+    return res.json();
+  },
+
+  async uploadFile(file, mode = 'append') {
+    const formData = new FormData();
+    formData.append('file', file);
+    formData.append('mode', mode);
+    formData.append('date_format', 'auto');
+    formData.append('time_format', 'auto');
+    const res = await fetch(`${API_BASE}/upload`, {
+      method: 'POST',
+      body: formData,
+    });
+    const data = await res.json();
+    if (!res.ok) {
+      const errDetail = Array.isArray(data.errors) ? data.errors.join('; ') : (data.message || data.detail || 'Upload failed');
+      throw new Error(errDetail);
+    }
+    return data;
+  },
+
+  async resetDemo() {
+    const res = await fetch(`${API_BASE}/reset-demo`, { method: 'POST' });
+    if (!res.ok) throw new Error('Failed to reset demo dataset');
+    return res.json();
+  },
+
+  async loadSample(scenario) {
+    const res = await fetch(`${API_BASE}/load-sample/${scenario}`, { method: 'POST' });
+    if (!res.ok) throw new Error(`Failed to load ${scenario} scenario`);
+    return res.json();
+  },
+
+  async getCases() {
+    const res = await fetch(`${API_BASE}/cases`);
+    if (!res.ok) throw new Error('Failed to fetch cases');
+    return res.json();
+  },
+
+  async getCaseById(caseId) {
+    const res = await fetch(`${API_BASE}/cases/${caseId}`);
+    if (!res.ok) throw new Error(`Case ${caseId} not found`);
+    return res.json();
+  },
+
+  async createCase(caseData) {
+    const res = await fetch(`${API_BASE}/cases`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(caseData),
+    });
+    if (!res.ok) throw new Error('Failed to create investigation case');
+    return res.json();
+  },
+
+  async updateCase(caseId, updateData) {
+    const res = await fetch(`${API_BASE}/cases/${caseId}`, {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(updateData),
+    });
+    if (!res.ok) throw new Error('Failed to update case');
+    return res.json();
+  },
+
+  async addCaseNote(caseId, noteData) {
+    const res = await fetch(`${API_BASE}/cases/${caseId}/notes`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(noteData),
+    });
+    if (!res.ok) throw new Error('Failed to add case note');
+    return res.json();
+  },
+
+  async simulatePlaybook(data) {
+    const res = await fetch(`${API_BASE}/playbooks/simulate`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data),
+    });
+    if (!res.ok) throw new Error('Failed to execute simulated playbook');
+    return res.json();
+  },
+
+  async getPlaybookHistory() {
+    const res = await fetch(`${API_BASE}/playbooks/history`);
+    if (!res.ok) throw new Error('Failed to fetch playbook history');
+    return res.json();
+  },
+
+  async clearData() {
+    const res = await fetch(`${API_BASE}/clear`, { method: 'POST' });
+    if (!res.ok) throw new Error('Failed to clear telemetry dataset');
+    return res.json();
+  },
+
+  getPdfUrl(alertId = '', dateFormat = 'YYYY-MM-DD', timeFormat = '24h', timezone = 'UTC') {
+    const params = new URLSearchParams({
+      date_format: dateFormat,
+      time_format: timeFormat,
+      timezone_preference: timezone
+    });
+    const base = alertId ? `${API_BASE}/reports/pdf/${encodeURIComponent(alertId)}` : `${API_BASE}/reports/pdf`;
+    return `${base}?${params.toString()}`;
+  },
+
+  getCsvUrl(dateFormat = 'YYYY-MM-DD', timeFormat = '24h', timezone = 'UTC') {
+    const params = new URLSearchParams({
+      date_format: dateFormat,
+      time_format: timeFormat,
+      timezone_preference: timezone
+    });
+    return `${API_BASE}/reports/csv?${params.toString()}`;
+  },
+
+  getJsonUrl(dateFormat = 'YYYY-MM-DD', timeFormat = '24h', timezone = 'UTC') {
+    const params = new URLSearchParams({
+      date_format: dateFormat,
+      time_format: timeFormat,
+      timezone_preference: timezone
+    });
+    return `${API_BASE}/reports/json?${params.toString()}`;
+  },
+
+  async updateAlertWorkflow(alertId, payload) {
+    const res = await fetch(`${API_BASE}/alerts/${encodeURIComponent(alertId)}/workflow`, {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || 'Failed to update alert workflow');
+    return data;
+  },
+
+  async getAlertEntityGraph(alertId) {
+    const res = await fetch(`${API_BASE}/alerts/${encodeURIComponent(alertId)}/entity-graph`);
+    if (!res.ok) throw new Error('Failed to fetch entity graph');
+    return res.json();
+  },
+
+  async getAlertRelated(alertId) {
+    const res = await fetch(`${API_BASE}/alerts/${encodeURIComponent(alertId)}/related`);
+    if (!res.ok) throw new Error('Failed to fetch related alerts');
+    return res.json();
+  },
+
+  async getRules() {
+    const res = await fetch(`${API_BASE}/rules`);
+    if (!res.ok) throw new Error('Failed to fetch detection rules');
+    return res.json();
+  },
+
+  async validateRule(payload) {
+    const res = await fetch(`${API_BASE}/rules/validate`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || 'Rule validation failed');
+    return data;
+  },
+
+  async toggleRule(ruleId, enabled) {
+    const res = await fetch(`${API_BASE}/rules/${encodeURIComponent(ruleId)}/toggle`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ enabled }),
+    });
+    if (!res.ok) throw new Error('Failed to toggle rule');
+    return res.json();
+  },
+
+  async rerunCorrelation() {
+    const res = await fetch(`${API_BASE}/correlate`, { method: 'POST' });
+    if (!res.ok) throw new Error('Failed to run correlation engine');
+    return res.json();
+  },
+
+  async getMitreVersions() {
+    const res = await fetch(`${API_BASE}/mitre/versions`);
+    if (!res.ok) throw new Error('Failed to fetch MITRE versions');
+    return res.json();
+  },
+
+  async activateMitreVersion(version) {
+    const res = await fetch(`${API_BASE}/mitre/versions/${encodeURIComponent(version)}/activate`, { method: 'POST' });
+    if (!res.ok) throw new Error('Failed to activate MITRE version');
+    return res.json();
+  },
+
+  async compareMitreVersions(versionA, versionB) {
+    const params = new URLSearchParams({ version_a: versionA, version_b: versionB });
+    const res = await fetch(`${API_BASE}/mitre/versions/compare?${params.toString()}`);
+    if (!res.ok) throw new Error('Failed to compare MITRE versions');
+    return res.json();
+  },
+
+  async importMitreStix(payload) {
+    const res = await fetch(`${API_BASE}/mitre/import`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || 'Failed to import MITRE STIX bundle');
+    return data;
+  },
+
+  async getMitreCoverage(filters = {}) {
+    const params = new URLSearchParams();
+    Object.entries(filters).forEach(([k, v]) => {
+      if (v !== undefined && v !== null && v !== '' && v !== 'ALL') {
+        params.append(k, String(v));
+      }
+    });
+    const res = await fetch(`${API_BASE}/mitre/coverage?${params.toString()}`);
+    if (!res.ok) throw new Error('Failed to fetch MITRE coverage');
+    return res.json();
+  },
+
+  getMitreNavigatorUrl(version = '') {
+    const params = new URLSearchParams();
+    if (version) params.append('version', version);
+    const qs = params.toString();
+    return `${API_BASE}/mitre/navigator${qs ? `?${qs}` : ''}`;
+  }
+};

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "scn-h-01",
+    "timestamp": "2026-11-20T15:00:00+05:30",
+    "category": "SYSTEM",
+    "event_type": "process_execution",
+    "user": "engineer",
+    "host": "DEV-SRV",
+    "action": "executed",
+    "severity_score": 1.5,
+    "raw_log": "Started build script (+05:30)"
+  },
+  {
+    "id": "scn-h-02",
+    "timestamp": "1763631000",
+    "category": "SYSTEM",
+    "event_type": "process_execution",
+    "user": "engineer",
+    "host": "DEV-SRV",
+    "action": "executed",
+    "severity_score": 1.5,
+    "raw_log": "Completed build (epoch)"
+  }
+]

@@ -1,0 +1,2043 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document http://www.reportlab.com
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R /F5 6 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/BaseFont /Helvetica-BoldOblique /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F5 /Subtype /Type1 /Type /Font
+>>
+endobj
+7 0 obj
+<<
+/Contents 14 0 R /MediaBox [ 0 0 612 792 ] /Parent 13 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+8 0 obj
+<<
+/Contents 15 0 R /MediaBox [ 0 0 612 792 ] /Parent 13 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+9 0 obj
+<<
+/Contents 16 0 R /MediaBox [ 0 0 612 792 ] /Parent 13 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+10 0 obj
+<<
+/Contents 17 0 R /MediaBox [ 0 0 612 792 ] /Parent 13 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+11 0 obj
+<<
+/PageMode /UseNone /Pages 13 0 R /Type /Catalog
+>>
+endobj
+12 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20261126210551+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261126210551+05'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
+  /Subject (\(unspecified\)) /Title (\(anonymous\)) /Trapped /False
+>>
+endobj
+13 0 obj
+<<
+/Count 4 /Kids [ 7 0 R 8 0 R 9 0 R 10 0 R ] /Type /Pages
+>>
+endobj
+14 0 obj
+<<
+/Length 15704
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 36 710 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 3 cm
+q
+BT 1 0 0 1 0 19 Tm 16 TL /F2 13 Tf .058824 .090196 .164706 rg (TRACEX) Tj  T* /F2 6.5 Tf .05098 .580392 .533333 rg (CYBERSECURITY INCIDENT INVESTIGATION DOSSIER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 301 8 cm
+q
+BT 1 0 0 1 0 20.2 Tm 9 TL /F2 6.8 Tf .392157 .454902 .545098 rg (STATUS:) Tj /F1 6.8 Tf ( ACTIVE | ) Tj /F2 6.8 Tf (DATA:) Tj /F1 6.8 Tf ( SYNTHETIC TEST) Tj  T* /F2 6.8 Tf (ALERT:) Tj /F1 6.8 Tf ( ALT-FORCE-J.CHEN-1562024C | ) Tj /F2 6.8 Tf (CASE:) Tj /F1 6.8 Tf ( CASE-DUR-8F31) Tj  T* /F2 6.8 Tf (GENERATED:) Tj /F1 6.8 Tf ( 2026-11-26 15:35:51 UTC) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 42 707.2 cm
+q
+.8 w
+1 J
+.05098 .580392 .533333 RG
+n 0 0 m 528 0 l S
+Q
+Q
+q
+1 0 0 1 36 671.4 cm
+q
+.996078 .94902 .94902 rg
+n 0 31.8 540 -31.8 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 3 cm
+q
+BT 1 0 0 1 0 19.1 Tm 8.6 TL /F2 6.7 Tf .117647 .160784 .231373 rg (SYNTHETIC TEST DATA \227 NOT A VERIFIED REAL-WORLD INCIDENT) Tj /F1 6.7 Tf  T* /F1 6.2 Tf (Synthetic Indicators Detected: metadata.source_system=) Tj (') Tj (synthetic-endpoint) Tj (') Tj (; raw_log indicates source_system=) Tj (') Tj (synthetic-endpoint) Tj (') Tj (. Do not interpret or present these events as a verified live) Tj T* (production compromise.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.862745 .14902 .14902 RG
+.9 w
+n 0 31.8 m 540 31.8 l S
+n 0 0 m 540 0 l S
+n 0 0 m 0 31.8 l S
+n 540 0 m 540 31.8 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 667.4 cm
+Q
+q
+1 0 0 1 36 638.8 cm
+q
+.972549 .980392 .988235 rg
+n 0 28.6 540 -28.6 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 17.6 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 1.6 Tm /F2 6.4 Tf 8 TL (INCIDENT EVENTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 131 17.6 cm
+q
+BT 1 0 0 1 0 1.6 Tm 8 TL /F2 6.4 Tf .278431 .333333 .411765 rg (INCIDENT TRIGGERS \() Tj (>) Tj (=8.0\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 261 17.6 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 1.6 Tm /F2 6.4 Tf 8 TL (GLOBAL DB RECORDS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 401 17.6 cm
+q
+BT 1 0 0 1 0 1.6 Tm 8 TL /F2 6.4 Tf .278431 .333333 .411765 rg (DB DETECTIONS \() Tj (>) Tj (=8.0\) / CORR. ALERTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+BT 1 0 0 1 0 .1 Tm 8.6 TL /F2 8.5 Tf .058824 .090196 .164706 rg (9) Tj /F1 6.9 Tf ( ) Tj /F1 6.2 Tf .278431 .333333 .411765 rg (\(9 fail/elevated\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 131 3 cm
+q
+BT 1 0 0 1 0 .1 Tm 8.6 TL /F2 8.5 Tf .058824 .090196 .164706 rg (0) Tj /F1 6.9 Tf ( ) Tj /F1 6.2 Tf .278431 .333333 .411765 rg (\(max 5.5/10\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 261 3 cm
+q
+BT 1 0 0 1 0 .1 Tm 8.6 TL /F2 8.5 Tf .058824 .090196 .164706 rg (145,011) Tj /F1 6.9 Tf ( ) Tj /F1 6.2 Tf .278431 .333333 .411765 rg (\(20,830 elevated/fail\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 401 3 cm
+q
+BT 1 0 0 1 0 .1 Tm 8.6 TL /F2 8.5 Tf .72549 .109804 .109804 rg (0) Tj /F1 6.9 Tf .058824 .090196 .164706 rg ( det / ) Tj /F2 8.5 Tf .705882 .32549 .035294 rg (4,194) Tj /F1 6.9 Tf .058824 .090196 .164706 rg ( corr) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.886275 .909804 .941176 RG
+.5 w
+n 0 28.6 m 540 28.6 l S
+n 0 0 m 540 0 l S
+n 0 0 m 0 28.6 l S
+n 540 0 m 540 28.6 l S
+n 0 14.6 m 540 14.6 l S
+n 125 0 m 125 28.6 l S
+n 255 0 m 255 28.6 l S
+n 395 0 m 395 28.6 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 636.8 cm
+Q
+q
+1 0 0 1 42 621.2 cm
+q
+BT 1 0 0 1 0 9.6 Tm 7.8 TL /F3 6 Tf .392157 .454902 .545098 rg (COUNTER RECONCILIATION: Single-event high-severity triggers \(severity_score >) Tj (= 8.0\) = 0 globally and 0 in this incident; however, 4,194 correlated alert\(s\) \(including active incident) Tj T* (ALT-FORCE-J.CHEN-1562024C with 9 events, max event severity 5.5/10.0\) were triggered by multi-event threshold/sequence correlation rules across 20,830 elevated/failed event\(s\) in the database.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 605.6 cm
+q
+BT 1 0 0 1 0 9.6 Tm 7.8 TL /F4 6 Tf .392157 .454902 .545098 rg (EXPORT SCOPE \(TRUNCATED GENERAL SAMPLE / INCIDENT COMPLETE\):) Tj /F3 6 Tf ( General database view sampled 5,009 of 145,011 records \(5,000-row query cap, DB window 2026-10-13 00:00:00) Tj T* (UTC to 2026-10-14 00:00:00 UTC\); 100% of 9 incident-linked supporting event\(s\) are preserved below without sampling loss.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 602.6 cm
+Q
+q
+1 0 0 1 36 426.4 cm
+q
+.972549 .980392 .988235 rg
+n 0 176.2 540 -176.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 165.2 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 1.6 Tm /F2 6.4 Tf 8 TL (Incident Title:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91 156 cm
+q
+.058824 .090196 .164706 rg
+BT 1 0 0 1 0 10.3 Tm /F2 6.9 Tf 8.6 TL (Repeated Authentication Failures \(9 Attempts -) Tj T* (j.chen\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 276 165.2 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 1.6 Tm /F2 6.4 Tf 8 TL (Triage Matrix:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 368 156 cm
+q
+BT 1 0 0 1 0 10.3 Tm 8.6 TL /F2 6.9 Tf .72549 .109804 .109804 rg (HIGH \(75/100\)) Tj /F1 6.9 Tf .058824 .090196 .164706 rg ( \177 Conf: ) Tj /F2 6.9 Tf (Medium \(59/100 heuristic\)) Tj /F1 6.9 Tf ( \177) Tj T* (Pri: ) Tj /F2 6.9 Tf (P2 \(67/100\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 142 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 1.6 Tm /F2 6.4 Tf 8 TL (Target Account:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91 141.4 cm
+q
+.058824 .090196 .164706 rg
+BT 1 0 0 1 0 1.7 Tm /F1 6.9 Tf 8.6 TL (j.chen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 276 142 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 1.6 Tm /F2 6.4 Tf 8 TL (Observed Source IP\(s\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 368 98.4 cm
+q
+.058824 .090196 .164706 rg
+BT 1 0 0 1 0 44.7 Tm /F1 6.9 Tf 8.6 TL (9 unique IP\(s\): 192.168.1.39 [Private IP \227 Internal) Tj T* (Network]; 192.168.3.249 [Private IP \227 Internal) Tj T* (Network]; 192.168.6.185 [Private IP \227 Internal) Tj T* (Network]; 192.168.2.47 [Private IP \227 Internal) Tj T* (Network]; 192.168.7.18 [Private IP \227 Internal) Tj T* (Network]; ... \(+4 additional distinct IPs\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 84.4 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 1.6 Tm /F2 6.4 Tf 8 TL (Involved Host\(s\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91 83.8 cm
+q
+.058824 .090196 .164706 rg
+BT 1 0 0 1 0 1.7 Tm /F1 6.9 Tf 8.6 TL (PROD-DB01 [Internal Enterprise Host]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 276 84.4 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 1.6 Tm /F2 6.4 Tf 8 TL (Targeted Endpoints:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 368 75.2 cm
+q
+.058824 .090196 .164706 rg
+BT 1 0 0 1 0 10.3 Tm /F1 6.9 Tf 8.6 TL (Self-targeted reporting host only \(PROD-DB01\); 0) Tj T* (distinct remote hosts targeted) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 61.2 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 1.6 Tm /F2 6.4 Tf 8 TL (Destination IP\(s\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91 34.8 cm
+q
+.058824 .090196 .164706 rg
+BT 1 0 0 1 0 27.5 Tm /F1 6.9 Tf 8.6 TL (9 IP\(s\): 10.0.4.136 [Private IP \227 Internal Network];) Tj T* (10.0.3.239 [Private IP \227 Internal Network]; 10.0.2.118) Tj T* ([Private IP \227 Internal Network]; 10.0.1.48 [Private IP \227) Tj T* (Internal Network] \(+5 more\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 276 61.2 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 1.6 Tm /F2 6.4 Tf 8 TL (VPN / NAT Gateway:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 368 60.6 cm
+q
+.058824 .090196 .164706 rg
+BT 1 0 0 1 0 1.7 Tm /F1 6.9 Tf 8.6 TL (Not verified \(no gateway/NAT indicator in logs\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 20.8 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 1.6 Tm /F2 6.4 Tf 8 TL (Observed Window:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91 20.2 cm
+q
+.058824 .090196 .164706 rg
+BT 1 0 0 1 0 1.7 Tm /F1 6.9 Tf 8.6 TL (2026-10-13 08:27:50 UTC to 2026-10-13 08:37:13 UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 276 20.8 cm
+q
+BT 1 0 0 1 0 1.6 Tm 8 TL /F2 6.4 Tf .278431 .333333 .411765 rg (ATT) Tj (&) Tj (CK Version:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 368 3 cm
+q
+BT 1 0 0 1 0 18.9 Tm 8.6 TL /F1 6.9 Tf .058824 .090196 .164706 rg (Mapped: v16.1 | Active Engine: v20.1 \(Latest Official:) Tj T* (v20.1, 2026-11-05\) \227 ) Tj /F2 6.9 Tf (OUTDATED MAPPING) Tj T* (NOTICE) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.886275 .909804 .941176 RG
+.5 w
+n 0 176.2 m 540 176.2 l S
+n 0 0 m 540 0 l S
+n 0 0 m 0 176.2 l S
+n 540 0 m 540 176.2 l S
+n 0 153 m 540 153 l S
+n 0 95.4 m 540 95.4 l S
+n 0 72.2 m 540 72.2 l S
+n 0 31.8 m 540 31.8 l S
+n 85 0 m 85 176.2 l S
+n 270 0 m 270 176.2 l S
+n 362 0 m 362 176.2 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 424.4 cm
+Q
+q
+1 0 0 1 42 408.8 cm
+q
+BT 1 0 0 1 0 9.6 Tm 7.8 TL /F4 6 Tf .392157 .454902 .545098 rg (Network Attribution Boundary:) Tj /F3 6 Tf ( All/Primary observed source IP \(192.168.1.39\) is in RFC 1918 private space \(9 unique source IP\(s\) observed\). Must NOT be treated as an external attacker unless) Tj T* (edge firewall/VPN logs corroborate external ingress.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 401 cm
+q
+BT 1 0 0 1 0 1.8 Tm 7.8 TL /F4 6 Tf .392157 .454902 .545098 rg (OUTDATED MAPPING NOTICE \227 ATT) Tj (&) Tj (CK Version Notice:) Tj /F3 6 Tf ( Historical investigation mapping uses ATT) Tj (&) Tj (CK v16.1; latest official release is v20.1 \(published 2026-11-05\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 398 cm
+Q
+q
+1 0 0 1 42 382 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11 TL /F2 8.5 Tf .058824 .090196 .164706 rg (1. Incident Executive Summary & Evidence-Grounded Detection Rationale) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 370.3 cm
+q
+BT 1 0 0 1 0 2.2 Tm 9.2 TL /F1 7 Tf .2 .254902 .333333 rg (Account ') Tj (j.chen) Tj (' registered 9 authentication failures within 15 minutes from source 192.168.1.39.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 368.3 cm
+Q
+q
+1 0 0 1 36 327.9 cm
+q
+.937255 .964706 1 rg
+n 0 40.4 540 -40.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 3 cm
+q
+BT 1 0 0 1 0 27.7 Tm 8.6 TL /F2 6.7 Tf .117647 .160784 .231373 rg (CORRELATION RATIONALE \(EVENT-VERIFIED\):) Tj /F1 6.7 Tf ( Authentication-only correlation under rule RULE-SEC-002-BRUTE-FORCE: matched 9 AUTHENTICATION event\(s\) \(9) Tj T* (failure\(s\), 0 success\(es\)\) for account ') Tj (j.chen) Tj (' on host ') Tj (PROD-DB01) Tj (' across 9 distinct source IP\(s\) \(192.168.1.39, 192.168.10.104, 192.168.2.2, 192.168.2.47, 192.168.3.249, +4) Tj T* (more\) between 2026-10-13T08:27:50Z and 2026-10-13T08:37:13Z. Pattern: Distributed source pattern \(9 distinct source IPs across 9 events\). No NETWORK flow, remote lateral) Tj T* (connection, or SYSTEM/PROCESS execution events are present in this alert) Tj (') Tj (s supporting evidence.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.74902 .858824 .996078 RG
+.5 w
+n 0 40.4 m 540 40.4 l S
+n 0 0 m 540 0 l S
+n 0 0 m 0 40.4 l S
+n 540 0 m 540 40.4 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 325.9 cm
+Q
+q
+1 0 0 1 42 316.7 cm
+q
+BT 1 0 0 1 0 2.2 Tm 9.2 TL /F1 7 Tf .2 .254902 .333333 rg (\177 Authentication-Only Event Scope: 9 failed and 0 successful authentication record\(s\) for ') Tj (j.chen) Tj (' on PROD-DB01.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 307.5 cm
+q
+.2 .254902 .333333 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7 Tf 9.2 TL (\177 Origin Address Pattern: Distributed source pattern \(9 distinct source IPs across 9 events\) \(192.168.1.39, 192.168.10.104, 192.168.2.2, 192.168.2.47...\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 289.1 cm
+q
+.2 .254902 .333333 rg
+BT 1 0 0 1 0 11.4 Tm /F1 7 Tf 9.2 TL (\177 Auth Telemetry Ports Logged: 9 authentication row\(s\) carried port metadata \(22, 53, 80, 445\); these reflect authentication telemetry attributes, NOT network lateral) Tj T* (traversal.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 286.1 cm
+Q
+q
+1 0 0 1 42 270.1 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11 TL /F2 8.5 Tf .058824 .090196 .164706 rg (2. MITRE ATT) Tj (&) Tj (CK Framework Mapping, Coverage Scope & Validation Evidence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 252 cm
+q
+BT 1 0 0 1 0 9.6 Tm -0.07512 Tw 7.8 TL /F4 6 Tf .392157 .454902 .545098 rg (ATT) Tj (&) Tj (CK Coverage Scope \(v20.1 \227 Partial Enterprise Subgraph\):) Tj /F3 6 Tf ( Imported Techniques: ) Tj /F4 6 Tf (25/867) Tj /F3 6 Tf ( | Detection Strategies \(DET\): ) Tj /F4 6 Tf (22/708) Tj /F3 6 Tf ( | Analytics \(AN\): ) Tj /F4 6 Tf (86/1773) Tj /F3 6 Tf ( | Data Components \(DC\): ) Tj /F4 6 Tf (26/109) Tj /F3 6 Tf (. 25) Tj T* 0 Tw (technique\(s\) evaluated locally; 842 remaining Enterprise techniques are unimported/unassessed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 250 cm
+Q
+q
+1 0 0 1 36 57.6 cm
+q
+.945098 .960784 .976471 rg
+n 0 192.4 540 -22.4 re f*
+1 1 1 rg
+n 0 170 540 -170 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 181.2 cm
+q
+BT 1 0 0 1 0 1.7 Tm 8.2 TL /F2 6.5 Tf .117647 .160784 .231373 rg (Technique & Tactic) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91 181.2 cm
+q
+BT 1 0 0 1 0 1.7 Tm 8.2 TL /F2 6.5 Tf .117647 .160784 .231373 rg (Detection Strategy & Analytics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 209 173 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 9.9 Tm /F2 6.5 Tf 8.2 TL (Required DCs vs Available) Tj T* (Telemetry) Tj T* ET
+Q
+Q
+q
+1 0 0 1 321 181.2 cm
+q
+BT 1 0 0 1 0 1.7 Tm 8.2 TL /F2 6.5 Tf .117647 .160784 .231373 rg (Supporting IDs & Validation Evidence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 451 173 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 9.9 Tm /F2 6.5 Tf 8.2 TL (Separated Validation) Tj T* (Statuses) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 150.6 cm
+q
+BT 1 0 0 1 0 10 Tm 8.2 TL /F2 6.4 Tf .117647 .160784 .231373 rg (T1110) Tj /F1 6.4 Tf ( \227 Brute Force) Tj  T* .278431 .333333 .411765 rg (Tactic: Credential Access) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91 85 cm
+q
+BT 1 0 0 1 0 75.6 Tm 8.2 TL /F2 6.4 Tf .117647 .160784 .231373 rg (DET:) Tj /F1 6.4 Tf ( DET0001 \(Detection Strategy) Tj T* (for Credential Brute Force &) Tj T* (Spraying\)) Tj  T* /F2 6.4 Tf (Analytics:) Tj /F1 6.4 Tf  T* (AN1001 [Linux, Windows, Identity) Tj T* (Provider]: Candidate \(DC Met;) Tj T* (Platform Unverified\)) Tj  T* (AN1002 [Linux, Windows, Identity) Tj T* (Provider]: Not Applicable) Tj T* (\(Single-User Scope\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 209 126 cm
+q
+BT 1 0 0 1 0 34.6 Tm 8.2 TL /F2 6.4 Tf .117647 .160784 .231373 rg (Required:) Tj /F1 6.4 Tf ( DC0026 \(User Account) Tj T* (Authentication\)) Tj  T* /F2 6.4 Tf (Available:) Tj /F1 6.4 Tf ( DC0026 \(User Account) Tj T* (Authentication\)) Tj  T* /F2 6.4 Tf (Missing:) Tj /F1 6.4 Tf ( None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 321 3 cm
+q
+BT 1 0 0 1 0 157.6 Tm 8.2 TL /F2 6.4 Tf .117647 .160784 .231373 rg (Event IDs \(9\):) Tj /F1 6.4 Tf ( E-000089437,) Tj T* (E-000122842, E-000031380,) Tj T* (E-000102427, E-000120433,) Tj T* (E-000115266, E-000053562,) Tj T* (E-000012032, E-000062546) Tj  T* /F2 6.4 Tf (Evidence:) Tj /F1 6.4 Tf ( Rule: Rule Triggered) Tj T* (\(RULE-SEC-002-BRUTE-FORCE\) |) Tj T* (Analytics: Partial / Unverified Platform) Tj T* (\(AN1001\) | Observed DCs: [DC0026) Tj T* (\(User Account Authentication\)] | Events:) Tj T* (E-000089437, E-000122842,) Tj T* (E-000031380, E-000102427,) Tj T* (E-000120433, E-000115266,) Tj T* (E-000053562, E-000012032,) Tj T* (E-000062546) Tj  T* /F2 6.4 Tf (Gap Detail:) Tj /F1 6.4 Tf ( Partial: DC\(s\) present) Tj T* (\(DC0026 \(User Account Authentication\)\)) Tj T* (across 9 event\(s\); platform provenance) Tj T* (unverified and no process/logon-session) Tj T* (corroboration present.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 451 117.8 cm
+q
+BT 1 0 0 1 0 42.8 Tm 8.2 TL /F2 6.4 Tf .117647 .160784 .231373 rg (Mapping Status:) Tj /F1 6.4 Tf ( ) Tj /F2 6.4 Tf .705882 .32549 .035294 rg (Candidate) Tj /F1 6.4 Tf .117647 .160784 .231373 rg  T* /F2 6.4 Tf (Rule:) Tj /F1 6.4 Tf ( Rule Triggered \(RULE) Tj  T* (-SEC-002-BRUTE-FORCE\)) Tj  T* /F2 6.4 Tf (Analytic:) Tj /F1 6.4 Tf ( Partial / Unverified) Tj T* (Platform \(AN1001\)) Tj  T* /F2 6.4 Tf (Sufficiency:) Tj /F1 6.4 Tf ( Partial) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.886275 .909804 .941176 RG
+.5 w
+n 0 192.4 m 540 192.4 l S
+n 0 0 m 540 0 l S
+n 0 0 m 0 192.4 l S
+n 540 0 m 540 192.4 l S
+.796078 .835294 .882353 RG
+.8 w
+n 0 170 m 540 170 l S
+.886275 .909804 .941176 RG
+.5 w
+n 0 170 m 540 170 l S
+n 85 0 m 85 192.4 l S
+n 203 0 m 203 192.4 l S
+n 315 0 m 315 192.4 l S
+n 445 0 m 445 192.4 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 54.6 cm
+Q
+.886275 .909804 .941176 RG
+.5 w
+n 36 26 m 576 26 l S
+BT /F2 7 Tf 8.4 TL ET
+.05098 .580392 .533333 rg
+BT 1 0 0 1 36 16 Tm (TRACEX) Tj T* ET
+BT /F1 6.5 Tf 7.8 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 80 16 Tm (\177  Defensive Telemetry Correlation Platform  \177  Preserved Log Telemetry) Tj T* ET
+BT /F1 7 Tf 8.4 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 540.195 16 Tm (Page 1 of 4) Tj T* ET
+ 
+endstream
+endobj
+15 0 obj
+<<
+/Length 9266
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 42 737 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11 TL /F2 8.5 Tf .058824 .090196 .164706 rg (3. Risk, Confidence & Priority Score Breakdown & Methodology) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 493.5 cm
+q
+.945098 .960784 .976471 rg
+n 0 241 540 -14.2 re f*
+1 1 1 rg
+n 0 226.8 540 -14.2 re f*
+.972549 .980392 .988235 rg
+n 0 212.6 540 -71.6 re f*
+1 1 1 rg
+n 0 141 540 -30.6 re f*
+.972549 .980392 .988235 rg
+n 0 110.4 540 -47 re f*
+1 1 1 rg
+n 0 63.4 540 -63.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 229.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Dimension) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101 229.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Final Score) Tj T* ET
+Q
+Q
+q
+1 0 0 1 196 229.8 cm
+q
+BT 1 0 0 1 0 1.7 Tm 8.2 TL /F2 6.5 Tf .117647 .160784 .231373 rg (Calculation Method & Contributing Factors) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 215.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (Severity \(Impact\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101 215.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (75/100 \(High\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 196 215.6 cm
+q
+BT 1 0 0 1 0 1.8 Tm 8.2 TL /F1 6.4 Tf .117647 .160784 .231373 rg (Base rule impact tier ') Tj (High) Tj (' \(75/100\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 193.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F2 6.4 Tf 8.2 TL (Confidence \(Evidence) Tj T* (Index\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101 193.2 cm
+q
+BT 1 0 0 1 0 10 Tm 8.2 TL /F2 6.4 Tf .117647 .160784 .231373 rg (59/100 \(Medium\)) Tj /F1 6.4 Tf  T* /F1 5.5 Tf .278431 .333333 .411765 rg (Heuristic index \(NOT % prob.\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 196 144 cm
+q
+BT 1 0 0 1 0 59.2 Tm 8.2 TL /F2 6.4 Tf .117647 .160784 .231373 rg (Scale:) Tj /F1 6.4 Tf ( 0-100 heuristic evidence index \(not a calibrated statistical probability\)) Tj  T* /F2 6.4 Tf (Formula:) Tj /F1 6.4 Tf ( Confidence = RuleBaseline\(35*rel\) + RepeatedObsCap\() Tj (<) Tj (=7\) + IndepSources\() Tj (<) Tj (=15\) +) Tj T* (IndepCategories\() Tj (<) Tj (=15\) + Timestamps\() Tj (<) Tj (=12\) + Entities\() Tj (<) Tj (=10\) + VerifiedContext\() Tj (<) Tj (=6\) - MissingPenalty) Tj  T* /F2 6.4 Tf (Factors:) Tj /F1 6.4 Tf ( Rule match heuristic baseline \(85% config weight -) Tj (> +29.75/35\); Repeated observation volume: 9 event\(s\),) Tj T* (capped at +7.0/7 \(not independent corroboration\); Independent corroboration UNAVAILABLE \(+0.0/30\): only 1) Tj T* (source\(s\) [synthetic-endpoint] and 1 category [AUTHENTICATION]; Verified UTC timestamp completeness: 9/9) Tj T* (\(+12.0/12\); Entity telemetry coverage \(user=True, source_ip=True, host=True\) \(+10/10\); Identity & asset verification:) Tj T* (Estimated from hostname \(+0/6\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 129.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (Asset Importance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101 121.6 cm
+q
+BT 1 0 0 1 0 10 Tm 8.2 TL /F2 6.4 Tf .117647 .160784 .231373 rg (60/100) Tj /F1 6.4 Tf  T* /F2 5.5 Tf .705882 .32549 .035294 rg (Estimated from hostname) Tj T* ET
+Q
+Q
+q
+1 0 0 1 196 113.4 cm
+q
+BT 1 0 0 1 0 18.2 Tm 8.2 TL /F1 6.4 Tf .117647 .160784 .231373 rg (Estimated from hostname tokens \(PROD-DB01\) -) Tj (> 60/100; CMDB unavailable \(discounted from 90/100 verified tier to) Tj T* (avoid over-scoring unverified names\). Unverified hostname estimate contributes +9.0 Priority pts instead of +13.5 for) Tj T* (verified CMDB Tier-0 assets \(-4.5 pts\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 99.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (Priority \(Triage\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101 99.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (P2 \(67/100\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 196 66.4 cm
+q
+BT 1 0 0 1 0 34.6 Tm 8.2 TL /F1 6.4 Tf .117647 .160784 .231373 rg (Priority = 0.40*Severity + 0.25*Confidence + 0.15*AssetImportance + 0.10*Recurrence + 0.10*TimeSensitivity) Tj  T* (Contributions: severity=75.0\3270.4-) Tj (>) Tj (30.0, confidence=59.0\3270.25-) Tj (>) Tj (14.75, asset_importance=60.0\3270.15-) Tj (>) Tj (9.0,) Tj T* (recurrence=97.0\3270.1-) Tj (>) Tj (9.7, time_sensitivity=40.0\3270.1-) Tj (>) Tj (4.0) Tj  T* /F2 6.4 Tf (Historical Recalibration:) Tj /F1 6.4 Tf ( Historical DB row retained legacy uncalibrated scores \(Conf=83, Pri=78\); recalibrated live to) Tj T* (Conf=59/100 \(Medium\), Asset=Estimated from hostname, Pri=P2 \(67/100\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 44 cm
+q
+BT 1 0 0 1 0 10 Tm 8.2 TL /F2 6.4 Tf .117647 .160784 .231373 rg (Missing Information &) Tj T* (Asset Context) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101 52.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F3 6.4 Tf 8.2 TL (Gaps Disclosed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 196 3 cm
+q
+BT 1 0 0 1 0 51 Tm 8.2 TL /F2 6.4 Tf .117647 .160784 .231373 rg (Missing Telemetry:) Tj /F1 6.4 Tf ( Verified CMDB / asset inventory mapping unavailable; Independent secondary telemetry source or) Tj T* (cross-category corroboration unavailable; MFA verification / identity provider session status unavailable; Endpoint EDR) Tj T* (process tree telemetry unavailable in incident scope) Tj  T* /F2 6.4 Tf (Unavailable Asset Context:) Tj /F1 6.4 Tf ( Asset Classification: Estimated from hostname. Estimated from hostname tokens) Tj T* (\(PROD-DB01\) -) Tj (> 60/100; CMDB unavailable \(discounted from 90/100 verified tier to avoid over-scoring unverified) Tj T* (names\). Unverified hostname estimate contributes +9.0 Priority pts instead of +13.5 for verified CMDB Tier-0 assets) Tj T* (\(-4.5 pts\).) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.886275 .909804 .941176 RG
+.5 w
+n 0 241 m 540 241 l S
+n 0 0 m 540 0 l S
+n 0 0 m 0 241 l S
+n 540 0 m 540 241 l S
+n 0 226.8 m 540 226.8 l S
+n 0 212.6 m 540 212.6 l S
+n 0 141 m 540 141 l S
+n 0 110.4 m 540 110.4 l S
+n 0 63.4 m 540 63.4 l S
+n 95 0 m 95 241 l S
+n 190 0 m 190 241 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 490.5 cm
+Q
+q
+1 0 0 1 42 474.5 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11 TL /F2 8.5 Tf .058824 .090196 .164706 rg (4. Recommended Containment & Response Actions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 429.4 cm
+q
+.945098 .960784 .976471 rg
+n 0 42.6 540 -14.2 re f*
+1 1 1 rg
+n 0 28.4 540 -14.2 re f*
+.972549 .980392 .988235 rg
+n 0 14.2 540 -14.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 31.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Pri) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41 31.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Recommended Action) Tj T* ET
+Q
+Q
+q
+1 0 0 1 376 31.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Target Entity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 466 31.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Status) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 17.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (P1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41 17.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (Verify whether user recently reset their domain password.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 376 17.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (j.chen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 466 17.2 cm
+q
+.705882 .32549 .035294 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (Recommended) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (P2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41 3 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (Inspect source IP to check if it originates from an internal workstation or external VPN gateway.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 376 3 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (j.chen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 466 3 cm
+q
+.705882 .32549 .035294 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (Recommended) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.886275 .909804 .941176 RG
+.5 w
+n 0 42.6 m 540 42.6 l S
+n 0 0 m 540 0 l S
+n 0 0 m 0 42.6 l S
+n 540 0 m 540 42.6 l S
+.796078 .835294 .882353 RG
+.8 w
+n 0 28.4 m 540 28.4 l S
+.886275 .909804 .941176 RG
+.5 w
+n 0 28.4 m 540 28.4 l S
+n 0 14.2 m 540 14.2 l S
+n 35 0 m 35 42.6 l S
+n 370 0 m 370 42.6 l S
+n 460 0 m 460 42.6 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 427.4 cm
+Q
+q
+1 0 0 1 36 413.6 cm
+q
+1 .984314 .921569 rg
+n 0 13.8 540 -13.8 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 3 cm
+q
+BT 1 0 0 1 0 1.8 Tm 7.8 TL /F4 6 Tf .392157 .454902 .545098 rg (ANALYTICAL BOUNDARY:) Tj /F3 6 Tf ( Findings document telemetry correlation hypotheses, not definitive proof of compromise. SOC analyst verification and corroboration required.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.992157 .901961 .541176 RG
+.5 w
+n 0 13.8 m 540 13.8 l S
+n 0 0 m 540 0 l S
+n 0 0 m 0 13.8 l S
+n 540 0 m 540 13.8 l S
+Q
+Q
+Q
+BT /F2 7.5 Tf 9 TL ET
+.058824 .090196 .164706 rg
+BT 1 0 0 1 36 766 Tm (TRACEX) Tj T* ET
+BT /F1 7 Tf 8.4 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 82 766 Tm (\177  SOC Forensic Incident Dossier) Tj T* ET
+BT /F2 6.5 Tf 7.8 TL ET
+.705882 .32549 .035294 rg
+BT 1 0 0 1 453.215 766 Tm (SYNTHETIC TEST DATA  //  TLP:CLEAR) Tj T* ET
+.886275 .909804 .941176 RG
+.5 w
+n 36 760 m 576 760 l S
+.886275 .909804 .941176 RG
+.5 w
+n 36 26 m 576 26 l S
+BT /F2 7 Tf 8.4 TL ET
+.05098 .580392 .533333 rg
+BT 1 0 0 1 36 16 Tm (TRACEX) Tj T* ET
+BT /F1 6.5 Tf 7.8 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 80 16 Tm (\177  Defensive Telemetry Correlation Platform  \177  Preserved Log Telemetry) Tj T* ET
+BT /F1 7 Tf 8.4 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 540.195 16 Tm (Page 2 of 4) Tj T* ET
+ 
+endstream
+endobj
+16 0 obj
+<<
+/Length 22886
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 42 737 cm
+q
+.058824 .090196 .164706 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (5. Chronological Forensic Investigation Timeline \(9 of 9 Incident Events\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 510.5 cm
+q
+.945098 .960784 .976471 rg
+n 0 224 540 -22.4 re f*
+1 1 1 rg
+n 0 201.6 540 -22.4 re f*
+.972549 .980392 .988235 rg
+n 0 179.2 540 -22.4 re f*
+1 1 1 rg
+n 0 156.8 540 -22.4 re f*
+.972549 .980392 .988235 rg
+n 0 134.4 540 -22.4 re f*
+1 1 1 rg
+n 0 112 540 -22.4 re f*
+.972549 .980392 .988235 rg
+n 0 89.6 540 -22.4 re f*
+1 1 1 rg
+n 0 67.2 540 -22.4 re f*
+.972549 .980392 .988235 rg
+n 0 44.8 540 -22.4 re f*
+1 1 1 rg
+n 0 22.4 540 -22.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 212.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Event ID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68 212.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Time \(UTC\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 138 212.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Category) Tj T* ET
+Q
+Q
+q
+1 0 0 1 216 212.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Identity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260 212.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Host / Endpoint) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336 204.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 9.9 Tm /F2 6.5 Tf 8.2 TL (Action /) Tj T* (Status) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 212.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Risk) Tj T* ET
+Q
+Q
+q
+1 0 0 1 418 212.8 cm
+q
+BT 1 0 0 1 0 1.7 Tm 8.2 TL /F2 6.5 Tf .117647 .160784 .231373 rg (Event Type & Source) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 190.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000089437) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68 182.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13) Tj T* (08:27:50 UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 138 190.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (AUTHENTICATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 216 190.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (j.chen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260 190.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (PROD-DB01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336 190.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (login_failure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 190.4 cm
+q
+.705882 .32549 .035294 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (5.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 418 190.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (authentication \(src=192.168.1.39\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 168 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000122842) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68 159.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13) Tj T* (08:28:47 UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 138 168 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (AUTHENTICATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 216 168 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (j.chen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260 168 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (PROD-DB01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336 168 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (login_failure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 168 cm
+q
+.705882 .32549 .035294 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (5.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 418 168 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (authentication \(src=192.168.3.249\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 145.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000031380) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68 137.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13) Tj T* (08:31:26 UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 138 145.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (AUTHENTICATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 216 145.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (j.chen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260 145.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (PROD-DB01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336 145.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (login_failure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 145.6 cm
+q
+.705882 .32549 .035294 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (5.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 418 145.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (authentication \(src=192.168.6.185\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 123.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000102427) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68 115 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13) Tj T* (08:31:57 UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 138 123.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (AUTHENTICATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 216 123.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (j.chen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260 123.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (PROD-DB01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336 123.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (login_failure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 123.2 cm
+q
+.705882 .32549 .035294 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (5.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 418 123.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (authentication \(src=192.168.2.47\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 100.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000120433) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68 92.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13) Tj T* (08:32:01 UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 138 100.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (AUTHENTICATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 216 100.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (j.chen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260 100.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (PROD-DB01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336 100.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (login_failure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 100.8 cm
+q
+.705882 .32549 .035294 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (5.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 418 100.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (authentication \(src=192.168.7.18\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 78.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000115266) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68 70.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13) Tj T* (08:33:42 UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 138 78.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (AUTHENTICATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 216 78.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (j.chen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260 78.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (PROD-DB01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336 78.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (login_failure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 78.4 cm
+q
+.705882 .32549 .035294 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (5.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 418 78.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (authentication \(src=192.168.7.20\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 56 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000053562) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68 47.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13) Tj T* (08:34:37 UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 138 56 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (AUTHENTICATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 216 56 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (j.chen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260 56 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (PROD-DB01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336 56 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (login_failure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 56 cm
+q
+.705882 .32549 .035294 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (5.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 418 56 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (authentication \(src=192.168.2.2\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 33.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000012032) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68 25.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13) Tj T* (08:35:16 UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 138 33.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (AUTHENTICATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 216 33.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (j.chen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260 33.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (PROD-DB01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336 33.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (login_failure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 33.6 cm
+q
+.705882 .32549 .035294 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (5.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 418 33.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (authentication \(src=192.168.10.104\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 11.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000062546) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68 3 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13) Tj T* (08:37:13 UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 138 11.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (AUTHENTICATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 216 11.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (j.chen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 260 11.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (PROD-DB01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336 11.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (login_failure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 11.2 cm
+q
+.705882 .32549 .035294 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (5.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 418 11.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F1 6.4 Tf 8.2 TL (authentication \(src=192.168.6.157\)) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.886275 .909804 .941176 RG
+.5 w
+n 0 224 m 540 224 l S
+n 0 0 m 540 0 l S
+n 0 0 m 0 224 l S
+n 540 0 m 540 224 l S
+.796078 .835294 .882353 RG
+.8 w
+n 0 201.6 m 540 201.6 l S
+.886275 .909804 .941176 RG
+.5 w
+n 0 201.6 m 540 201.6 l S
+n 0 179.2 m 540 179.2 l S
+n 0 156.8 m 540 156.8 l S
+n 0 134.4 m 540 134.4 l S
+n 0 112 m 540 112 l S
+n 0 89.6 m 540 89.6 l S
+n 0 67.2 m 540 67.2 l S
+n 0 44.8 m 540 44.8 l S
+n 0 22.4 m 540 22.4 l S
+n 62 0 m 62 224 l S
+n 132 0 m 132 224 l S
+n 210 0 m 210 224 l S
+n 254 0 m 254 224 l S
+n 330 0 m 330 224 l S
+n 382 0 m 382 224 l S
+n 412 0 m 412 224 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 506.5 cm
+Q
+q
+1 0 0 1 42 490.5 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11 TL /F2 8.5 Tf .058824 .090196 .164706 rg (6. Correlation Synthesis & Epistemic Distinctions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 350 cm
+q
+BT 1 0 0 1 0 131 Tm 9.2 TL /F1 7 Tf .2 .254902 .333333 rg (\177 ) Tj /F2 7 Tf (Observed Facts:) Tj /F1 7 Tf ( Telemetry covers 9 incident event\(s\) for 'j.chen' involving host\(s\) [PROD-DB01] and 9 distinct source IP\(s\) \(2026-10-13 08:27:50 UTC \226 2026-10-13) Tj T* (08:37:13 UTC\). Source pattern: ) Tj /F3 7 Tf (Distributed source pattern \(9 distinct source IPs across 9 events\)) Tj /F1 7 Tf (.) Tj  T* (\177 ) Tj /F2 7 Tf (Correlation Inference:) Tj /F1 7 Tf ( Triggered under rule RULE-SEC-002-BRUTE-FORCE \(Priority: ) Tj /F2 7 Tf (P2 67/100) Tj /F1 7 Tf (, Severity: ) Tj /F2 7 Tf (75/100) Tj /F1 7 Tf (, Confidence: ) Tj /F2 7 Tf (59/100 heuristic index) Tj /F1 7 Tf (\).) Tj T* (Authentication-only correlation under rule RULE-SEC-002-BRUTE-FORCE: matched 9 AUTHENTICATION event\(s\) \(9 failure\(s\), 0 success\(es\)\) for account ') Tj (j.chen) Tj (' on) Tj T* -0.08375 Tw (host ') Tj (PROD-DB01) Tj (' across 9 distinct source IP\(s\) \(192.168.1.39, 192.168.10.104, 192.168.2.2, 192.168.2.47, 192.168.3.249, +4 more\) between 2026-10-13T08:27:50Z and) Tj T* 0 Tw (2026-10-13T08:37:13Z. Pattern: Distributed source pattern \(9 distinct source IPs across 9 events\). No NETWORK flow, remote lateral connection, or SYSTEM/PROCESS) Tj T* (execution events are present in this alert) Tj (') Tj (s supporting evidence.) Tj  T* (\177 ) Tj /F2 7 Tf (Remaining Uncertainties & Plausible Hypotheses:) Tj /F1 7 Tf ( Attempts originated from 9 distinct source IPs \(192.168.1.39, 192.168.10.104, 192.168.2.2, 192.168.2.47,) Tj T* (192.168.3.249, +4 more\). A single-device cached credential does NOT explain multiple distinct source IPs unless dynamic DHCP/NAT rotation occurred; likewise,) Tj T* (distributed hostile activity cannot be concluded from internal IP diversity alone. Hypotheses: Synthetic dataset artifact: test fixture generator assigned randomized source) Tj T* (IPs \(9/9 distinct\) from synthetic-endpoint templates. | Shared infrastructure / dynamic egress: DHCP rotation, VDI pool, Kubernetes pod/container NAT, or internal) Tj T* (load-balanced proxy rotating across 9 RFC 1918/internal addresses. | Multiple internal hosts/services holding stale or rotating credentials for the same account. |) Tj T* (Distributed credential testing from multiple internal endpoints \(unconfirmed hypothesis \227 do NOT infer distributed hostile actor without perimeter/process evidence\)..) Tj  T* (\177 ) Tj /F2 7 Tf (Distinguishing Telemetry Required:) Tj /F1 7 Tf ( DHCP / IPAM lease logs correlating the distinct IPs to MAC addresses or device IDs; Internal proxy, NAT, or VPN concentrator) Tj T* (session translation tables; Auth client metadata \(SSH client version, User-Agent, Kerberos workstation field, MFA prompts\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 42 347 cm
+Q
+q
+1 0 0 1 42 331 cm
+q
+.058824 .090196 .164706 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (7. Preserved Raw Telemetry Audit Evidence \(9 of 9 Incident Records\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 68.3 cm
+q
+.945098 .960784 .976471 rg
+n 0 260.2 540 -14.2 re f*
+1 1 1 rg
+n 0 246 540 -49.2 re f*
+.972549 .980392 .988235 rg
+n 0 196.8 540 -49.2 re f*
+1 1 1 rg
+n 0 147.6 540 -49.2 re f*
+.972549 .980392 .988235 rg
+n 0 98.4 540 -49.2 re f*
+1 1 1 rg
+n 0 49.2 540 -49.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 249 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Event ID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 249 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Timestamp \(UTC\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156 249 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Complete Preserved Telemetry Record \(Untruncated\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 234.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000089437) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 226.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13 08:27:50) Tj T* (UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156 199.8 cm
+q
+BT 1 0 0 1 0 37.5 Tm 7.2 TL /F5 5.7 Tf .058824 .090196 .164706 rg ({) Tj (") Tj (event_id) Tj (") Tj (: ") Tj (E-000089437) Tj (") Tj (, ") Tj (timestamp) Tj (") Tj (: ") Tj (2026-10-13T08:27:50+00:00) Tj (") Tj (,) Tj  T* (") Tj (source_system) Tj (") Tj (: ") Tj (synthetic-endpoint) Tj (") Tj (, ") Tj (event_type) Tj (") Tj (: ") Tj (authentication) Tj (") Tj (,) Tj  T* (") Tj (action) Tj (") Tj (: ") Tj (login_failure) Tj (") Tj (, ") Tj (user) Tj (") Tj (: ") Tj (j.chen) Tj (") Tj (, ") Tj (source_ip) Tj (") Tj (: ") Tj (192.168.1.39) Tj (") Tj (,) Tj  T* (") Tj (dest_ip) Tj (") Tj (: ") Tj (10.0.4.136) Tj (") Tj (, ") Tj (host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (, ") Tj (dest_host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (,) Tj  T* (") Tj (port) Tj (") Tj (: ") Tj (22) Tj (") Tj (, ") Tj (protocol) Tj (") Tj (: ") Tj (TCP) Tj (") Tj (, ") Tj (bytes) Tj (") Tj (: ") Tj (111061) Tj (") Tj (, ") Tj (result) Tj (") Tj (: ") Tj (failure) Tj (") Tj (,) Tj  T* (") Tj (process) Tj (") Tj (: ") Tj (") Tj (, ") Tj (message) Tj (") Tj (: ") Tj (login_failure for j.chen on PROD-DB01) Tj (") Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 185.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000122842) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 177.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13 08:28:47) Tj T* (UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156 150.6 cm
+q
+BT 1 0 0 1 0 37.5 Tm 7.2 TL /F5 5.7 Tf .058824 .090196 .164706 rg ({) Tj (") Tj (event_id) Tj (") Tj (: ") Tj (E-000122842) Tj (") Tj (, ") Tj (timestamp) Tj (") Tj (: ") Tj (2026-10-13T08:28:47+00:00) Tj (") Tj (,) Tj  T* (") Tj (source_system) Tj (") Tj (: ") Tj (synthetic-endpoint) Tj (") Tj (, ") Tj (event_type) Tj (") Tj (: ") Tj (authentication) Tj (") Tj (,) Tj  T* (") Tj (action) Tj (") Tj (: ") Tj (login_failure) Tj (") Tj (, ") Tj (user) Tj (") Tj (: ") Tj (j.chen) Tj (") Tj (, ") Tj (source_ip) Tj (") Tj (: ") Tj (192.168.3.249) Tj (") Tj (,) Tj  T* (") Tj (dest_ip) Tj (") Tj (: ") Tj (10.0.3.239) Tj (") Tj (, ") Tj (host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (, ") Tj (dest_host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (,) Tj  T* (") Tj (port) Tj (") Tj (: ") Tj (53) Tj (") Tj (, ") Tj (protocol) Tj (") Tj (: ") Tj (UDP) Tj (") Tj (, ") Tj (bytes) Tj (") Tj (: ") Tj (329877) Tj (") Tj (, ") Tj (result) Tj (") Tj (: ") Tj (failure) Tj (") Tj (,) Tj  T* (") Tj (process) Tj (") Tj (: ") Tj (") Tj (, ") Tj (message) Tj (") Tj (: ") Tj (login_failure for j.chen on PROD-DB01) Tj (") Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 136.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000031380) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 128.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13 08:31:26) Tj T* (UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156 101.4 cm
+q
+BT 1 0 0 1 0 37.5 Tm 7.2 TL /F5 5.7 Tf .058824 .090196 .164706 rg ({) Tj (") Tj (event_id) Tj (") Tj (: ") Tj (E-000031380) Tj (") Tj (, ") Tj (timestamp) Tj (") Tj (: ") Tj (2026-10-13T08:31:26+00:00) Tj (") Tj (,) Tj  T* (") Tj (source_system) Tj (") Tj (: ") Tj (synthetic-endpoint) Tj (") Tj (, ") Tj (event_type) Tj (") Tj (: ") Tj (authentication) Tj (") Tj (,) Tj  T* (") Tj (action) Tj (") Tj (: ") Tj (login_failure) Tj (") Tj (, ") Tj (user) Tj (") Tj (: ") Tj (j.chen) Tj (") Tj (, ") Tj (source_ip) Tj (") Tj (: ") Tj (192.168.6.185) Tj (") Tj (,) Tj  T* (") Tj (dest_ip) Tj (") Tj (: ") Tj (10.0.2.118) Tj (") Tj (, ") Tj (host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (, ") Tj (dest_host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (,) Tj  T* (") Tj (port) Tj (") Tj (: ") Tj (53) Tj (") Tj (, ") Tj (protocol) Tj (") Tj (: ") Tj (UDP) Tj (") Tj (, ") Tj (bytes) Tj (") Tj (: ") Tj (379134) Tj (") Tj (, ") Tj (result) Tj (") Tj (: ") Tj (failure) Tj (") Tj (,) Tj  T* (") Tj (process) Tj (") Tj (: ") Tj (") Tj (, ") Tj (message) Tj (") Tj (: ") Tj (login_failure for j.chen on PROD-DB01) Tj (") Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 87.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000102427) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 79 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13 08:31:57) Tj T* (UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156 52.2 cm
+q
+BT 1 0 0 1 0 37.5 Tm 7.2 TL /F5 5.7 Tf .058824 .090196 .164706 rg ({) Tj (") Tj (event_id) Tj (") Tj (: ") Tj (E-000102427) Tj (") Tj (, ") Tj (timestamp) Tj (") Tj (: ") Tj (2026-10-13T08:31:57+00:00) Tj (") Tj (,) Tj  T* (") Tj (source_system) Tj (") Tj (: ") Tj (synthetic-endpoint) Tj (") Tj (, ") Tj (event_type) Tj (") Tj (: ") Tj (authentication) Tj (") Tj (,) Tj  T* (") Tj (action) Tj (") Tj (: ") Tj (login_failure) Tj (") Tj (, ") Tj (user) Tj (") Tj (: ") Tj (j.chen) Tj (") Tj (, ") Tj (source_ip) Tj (") Tj (: ") Tj (192.168.2.47) Tj (") Tj (,) Tj  T* (") Tj (dest_ip) Tj (") Tj (: ") Tj (10.0.1.48) Tj (") Tj (, ") Tj (host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (, ") Tj (dest_host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (,) Tj  T* (") Tj (port) Tj (") Tj (: ") Tj (53) Tj (") Tj (, ") Tj (protocol) Tj (") Tj (: ") Tj (UDP) Tj (") Tj (, ") Tj (bytes) Tj (") Tj (: ") Tj (364718) Tj (") Tj (, ") Tj (result) Tj (") Tj (: ") Tj (failure) Tj (") Tj (,) Tj  T* (") Tj (process) Tj (") Tj (: ") Tj (") Tj (, ") Tj (message) Tj (") Tj (: ") Tj (login_failure for j.chen on PROD-DB01) Tj (") Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 38 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000120433) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 29.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13 08:32:01) Tj T* (UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156 3 cm
+q
+BT 1 0 0 1 0 37.5 Tm 7.2 TL /F5 5.7 Tf .058824 .090196 .164706 rg ({) Tj (") Tj (event_id) Tj (") Tj (: ") Tj (E-000120433) Tj (") Tj (, ") Tj (timestamp) Tj (") Tj (: ") Tj (2026-10-13T08:32:01+00:00) Tj (") Tj (,) Tj  T* (") Tj (source_system) Tj (") Tj (: ") Tj (synthetic-endpoint) Tj (") Tj (, ") Tj (event_type) Tj (") Tj (: ") Tj (authentication) Tj (") Tj (,) Tj  T* (") Tj (action) Tj (") Tj (: ") Tj (login_failure) Tj (") Tj (, ") Tj (user) Tj (") Tj (: ") Tj (j.chen) Tj (") Tj (, ") Tj (source_ip) Tj (") Tj (: ") Tj (192.168.7.18) Tj (") Tj (,) Tj  T* (") Tj (dest_ip) Tj (") Tj (: ") Tj (10.0.5.41) Tj (") Tj (, ") Tj (host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (, ") Tj (dest_host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (,) Tj  T* (") Tj (port) Tj (") Tj (: ") Tj (22) Tj (") Tj (, ") Tj (protocol) Tj (") Tj (: ") Tj (TCP) Tj (") Tj (, ") Tj (bytes) Tj (") Tj (: ") Tj (101353) Tj (") Tj (, ") Tj (result) Tj (") Tj (: ") Tj (failure) Tj (") Tj (,) Tj  T* (") Tj (process) Tj (") Tj (: ") Tj (") Tj (, ") Tj (message) Tj (") Tj (: ") Tj (login_failure for j.chen on PROD-DB01) Tj (") Tj (}) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.886275 .909804 .941176 RG
+.5 w
+n 0 260.2 m 540 260.2 l S
+n 0 0 m 0 260.2 l S
+n 540 0 m 540 260.2 l S
+.796078 .835294 .882353 RG
+.8 w
+n 0 246 m 540 246 l S
+.886275 .909804 .941176 RG
+.5 w
+n 0 0 m 540 0 l S
+n 0 246 m 540 246 l S
+n 0 196.8 m 540 196.8 l S
+n 0 147.6 m 540 147.6 l S
+n 0 98.4 m 540 98.4 l S
+n 0 49.2 m 540 49.2 l S
+n 68 0 m 68 260.2 l S
+n 150 0 m 150 260.2 l S
+Q
+Q
+Q
+BT /F2 7.5 Tf 9 TL ET
+.058824 .090196 .164706 rg
+BT 1 0 0 1 36 766 Tm (TRACEX) Tj T* ET
+BT /F1 7 Tf 8.4 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 82 766 Tm (\177  SOC Forensic Incident Dossier) Tj T* ET
+BT /F2 6.5 Tf 7.8 TL ET
+.705882 .32549 .035294 rg
+BT 1 0 0 1 453.215 766 Tm (SYNTHETIC TEST DATA  //  TLP:CLEAR) Tj T* ET
+.886275 .909804 .941176 RG
+.5 w
+n 36 760 m 576 760 l S
+.886275 .909804 .941176 RG
+.5 w
+n 36 26 m 576 26 l S
+BT /F2 7 Tf 8.4 TL ET
+.05098 .580392 .533333 rg
+BT 1 0 0 1 36 16 Tm (TRACEX) Tj T* ET
+BT /F1 6.5 Tf 7.8 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 80 16 Tm (\177  Defensive Telemetry Correlation Platform  \177  Preserved Log Telemetry) Tj T* ET
+BT /F1 7 Tf 8.4 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 540.195 16 Tm (Page 3 of 4) Tj T* ET
+ 
+endstream
+endobj
+17 0 obj
+<<
+/Length 8628
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 36 537 cm
+q
+.945098 .960784 .976471 rg
+n 0 211 540 -14.2 re f*
+1 1 1 rg
+n 0 196.8 540 -49.2 re f*
+.972549 .980392 .988235 rg
+n 0 147.6 540 -49.2 re f*
+1 1 1 rg
+n 0 98.4 540 -49.2 re f*
+.972549 .980392 .988235 rg
+n 0 49.2 540 -49.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 199.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Event ID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 199.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Timestamp \(UTC\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156 199.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.7 Tm /F2 6.5 Tf 8.2 TL (Complete Preserved Telemetry Record \(Untruncated\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 185.6 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000115266) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 177.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13 08:33:42) Tj T* (UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156 150.6 cm
+q
+BT 1 0 0 1 0 37.5 Tm 7.2 TL /F5 5.7 Tf .058824 .090196 .164706 rg ({) Tj (") Tj (event_id) Tj (") Tj (: ") Tj (E-000115266) Tj (") Tj (, ") Tj (timestamp) Tj (") Tj (: ") Tj (2026-10-13T08:33:42+00:00) Tj (") Tj (,) Tj  T* (") Tj (source_system) Tj (") Tj (: ") Tj (synthetic-endpoint) Tj (") Tj (, ") Tj (event_type) Tj (") Tj (: ") Tj (authentication) Tj (") Tj (,) Tj  T* (") Tj (action) Tj (") Tj (: ") Tj (login_failure) Tj (") Tj (, ") Tj (user) Tj (") Tj (: ") Tj (j.chen) Tj (") Tj (, ") Tj (source_ip) Tj (") Tj (: ") Tj (192.168.7.20) Tj (") Tj (,) Tj  T* (") Tj (dest_ip) Tj (") Tj (: ") Tj (10.0.1.107) Tj (") Tj (, ") Tj (host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (, ") Tj (dest_host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (,) Tj  T* (") Tj (port) Tj (") Tj (: ") Tj (53) Tj (") Tj (, ") Tj (protocol) Tj (") Tj (: ") Tj (UDP) Tj (") Tj (, ") Tj (bytes) Tj (") Tj (: ") Tj (461119) Tj (") Tj (, ") Tj (result) Tj (") Tj (: ") Tj (failure) Tj (") Tj (,) Tj  T* (") Tj (process) Tj (") Tj (: ") Tj (") Tj (, ") Tj (message) Tj (") Tj (: ") Tj (login_failure for j.chen on PROD-DB01) Tj (") Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 136.4 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000053562) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 128.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13 08:34:37) Tj T* (UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156 101.4 cm
+q
+BT 1 0 0 1 0 37.5 Tm 7.2 TL /F5 5.7 Tf .058824 .090196 .164706 rg ({) Tj (") Tj (event_id) Tj (") Tj (: ") Tj (E-000053562) Tj (") Tj (, ") Tj (timestamp) Tj (") Tj (: ") Tj (2026-10-13T08:34:37+00:00) Tj (") Tj (,) Tj  T* (") Tj (source_system) Tj (") Tj (: ") Tj (synthetic-endpoint) Tj (") Tj (, ") Tj (event_type) Tj (") Tj (: ") Tj (authentication) Tj (") Tj (,) Tj  T* (") Tj (action) Tj (") Tj (: ") Tj (login_failure) Tj (") Tj (, ") Tj (user) Tj (") Tj (: ") Tj (j.chen) Tj (") Tj (, ") Tj (source_ip) Tj (") Tj (: ") Tj (192.168.2.2) Tj (") Tj (,) Tj  T* (") Tj (dest_ip) Tj (") Tj (: ") Tj (10.0.4.118) Tj (") Tj (, ") Tj (host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (, ") Tj (dest_host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (,) Tj  T* (") Tj (port) Tj (") Tj (: ") Tj (53) Tj (") Tj (, ") Tj (protocol) Tj (") Tj (: ") Tj (UDP) Tj (") Tj (, ") Tj (bytes) Tj (") Tj (: ") Tj (266397) Tj (") Tj (, ") Tj (result) Tj (") Tj (: ") Tj (failure) Tj (") Tj (,) Tj  T* (") Tj (process) Tj (") Tj (: ") Tj (") Tj (, ") Tj (message) Tj (") Tj (: ") Tj (login_failure for j.chen on PROD-DB01) Tj (") Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 87.2 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000012032) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 79 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13 08:35:16) Tj T* (UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156 52.2 cm
+q
+BT 1 0 0 1 0 37.5 Tm 7.2 TL /F5 5.7 Tf .058824 .090196 .164706 rg ({) Tj (") Tj (event_id) Tj (") Tj (: ") Tj (E-000012032) Tj (") Tj (, ") Tj (timestamp) Tj (") Tj (: ") Tj (2026-10-13T08:35:16+00:00) Tj (") Tj (,) Tj  T* (") Tj (source_system) Tj (") Tj (: ") Tj (synthetic-endpoint) Tj (") Tj (, ") Tj (event_type) Tj (") Tj (: ") Tj (authentication) Tj (") Tj (,) Tj  T* (") Tj (action) Tj (") Tj (: ") Tj (login_failure) Tj (") Tj (, ") Tj (user) Tj (") Tj (: ") Tj (j.chen) Tj (") Tj (, ") Tj (source_ip) Tj (") Tj (: ") Tj (192.168.10.104) Tj (") Tj (,) Tj  T* (") Tj (dest_ip) Tj (") Tj (: ") Tj (10.0.1.196) Tj (") Tj (, ") Tj (host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (, ") Tj (dest_host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (,) Tj  T* (") Tj (port) Tj (") Tj (: ") Tj (80) Tj (") Tj (, ") Tj (protocol) Tj (") Tj (: ") Tj (TCP) Tj (") Tj (, ") Tj (bytes) Tj (") Tj (: ") Tj (152494) Tj (") Tj (, ") Tj (result) Tj (") Tj (: ") Tj (failure) Tj (") Tj (,) Tj  T* (") Tj (process) Tj (") Tj (: ") Tj (") Tj (, ") Tj (message) Tj (") Tj (: ") Tj (login_failure for j.chen on PROD-DB01) Tj (") Tj (}) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 38 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 1.8 Tm /F2 6.4 Tf 8.2 TL (E-000062546) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 29.8 cm
+q
+.117647 .160784 .231373 rg
+BT 1 0 0 1 0 10 Tm /F1 6.4 Tf 8.2 TL (2026-10-13 08:37:13) Tj T* (UTC) Tj T* ET
+Q
+Q
+q
+1 0 0 1 156 3 cm
+q
+BT 1 0 0 1 0 37.5 Tm 7.2 TL /F5 5.7 Tf .058824 .090196 .164706 rg ({) Tj (") Tj (event_id) Tj (") Tj (: ") Tj (E-000062546) Tj (") Tj (, ") Tj (timestamp) Tj (") Tj (: ") Tj (2026-10-13T08:37:13+00:00) Tj (") Tj (,) Tj  T* (") Tj (source_system) Tj (") Tj (: ") Tj (synthetic-endpoint) Tj (") Tj (, ") Tj (event_type) Tj (") Tj (: ") Tj (authentication) Tj (") Tj (,) Tj  T* (") Tj (action) Tj (") Tj (: ") Tj (login_failure) Tj (") Tj (, ") Tj (user) Tj (") Tj (: ") Tj (j.chen) Tj (") Tj (, ") Tj (source_ip) Tj (") Tj (: ") Tj (192.168.6.157) Tj (") Tj (,) Tj  T* (") Tj (dest_ip) Tj (") Tj (: ") Tj (10.0.4.167) Tj (") Tj (, ") Tj (host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (, ") Tj (dest_host) Tj (") Tj (: ") Tj (PROD-DB01) Tj (") Tj (,) Tj  T* (") Tj (port) Tj (") Tj (: ") Tj (445) Tj (") Tj (, ") Tj (protocol) Tj (") Tj (: ") Tj (TCP) Tj (") Tj (, ") Tj (bytes) Tj (") Tj (: ") Tj (368683) Tj (") Tj (, ") Tj (result) Tj (") Tj (: ") Tj (failure) Tj (") Tj (,) Tj  T* (") Tj (process) Tj (") Tj (: ") Tj (") Tj (, ") Tj (message) Tj (") Tj (: ") Tj (login_failure for j.chen on PROD-DB01) Tj (") Tj (}) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.886275 .909804 .941176 RG
+.5 w
+n 0 211 m 540 211 l S
+n 0 196.8 m 0 211 l S
+n 0 0 m 0 196.8 l S
+n 540 196.8 m 540 211 l S
+n 540 0 m 540 196.8 l S
+n 0 0 m 540 0 l S
+.796078 .835294 .882353 RG
+.8 w
+n 0 196.8 m 540 196.8 l S
+.886275 .909804 .941176 RG
+.5 w
+n 0 196.8 m 540 196.8 l S
+n 68 196.8 m 68 211 l S
+n 150 196.8 m 150 211 l S
+n 0 147.6 m 540 147.6 l S
+n 0 98.4 m 540 98.4 l S
+n 0 49.2 m 540 49.2 l S
+n 68 0 m 68 196.8 l S
+n 150 0 m 150 196.8 l S
+Q
+Q
+Q
+q
+1 0 0 1 42 533 cm
+Q
+q
+1 0 0 1 36 495.8 cm
+q
+.972549 .980392 .988235 rg
+n 0 37.2 540 -37.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 3 cm
+q
+BT 1 0 0 1 0 25.2 Tm 7.8 TL /F3 6 Tf .392157 .454902 .545098 rg (DEFENSIVE OBSERVATION NOTICE: MITRE ATT) Tj (&) Tj (CK technique associations provided by TraceX are hypothesis-generating heuristic indicators based on observed telemetry characteristics. A) Tj T* (technique mapping does NOT establish confirmed hostile intent or attribution. Legitimate system administration, automated scheduled tasks, and benign software updates frequently display) Tj T* (overlapping telemetry patterns. Human investigation and multi-source corroboration are required.) Tj  T* /F4 6 Tf (AUDIT NOTICE:) Tj /F3 6 Tf ( Report generated from local SQLite telemetry records. Findings represent correlation hypotheses requiring human analyst corroboration. Authorized SOC evaluation use only.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.886275 .909804 .941176 RG
+.5 w
+n 0 37.2 m 540 37.2 l S
+n 0 0 m 540 0 l S
+n 0 0 m 0 37.2 l S
+n 540 0 m 540 37.2 l S
+Q
+Q
+Q
+BT /F2 7.5 Tf 9 TL ET
+.058824 .090196 .164706 rg
+BT 1 0 0 1 36 766 Tm (TRACEX) Tj T* ET
+BT /F1 7 Tf 8.4 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 82 766 Tm (\177  SOC Forensic Incident Dossier) Tj T* ET
+BT /F2 6.5 Tf 7.8 TL ET
+.705882 .32549 .035294 rg
+BT 1 0 0 1 453.215 766 Tm (SYNTHETIC TEST DATA  //  TLP:CLEAR) Tj T* ET
+.886275 .909804 .941176 RG
+.5 w
+n 36 760 m 576 760 l S
+.886275 .909804 .941176 RG
+.5 w
+n 36 26 m 576 26 l S
+BT /F2 7 Tf 8.4 TL ET
+.05098 .580392 .533333 rg
+BT 1 0 0 1 36 16 Tm (TRACEX) Tj T* ET
+BT /F1 6.5 Tf 7.8 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 80 16 Tm (\177  Defensive Telemetry Correlation Platform  \177  Preserved Log Telemetry) Tj T* ET
+BT /F1 7 Tf 8.4 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 540.195 16 Tm (Page 4 of 4) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000073 00000 n 
+0000000144 00000 n 
+0000000251 00000 n 
+0000000363 00000 n 
+0000000478 00000 n 
+0000000597 00000 n 
+0000000702 00000 n 
+0000000897 00000 n 
+0000001092 00000 n 
+0000001287 00000 n 
+0000001483 00000 n 
+0000001553 00000 n 
+0000001837 00000 n 
+0000001916 00000 n 
+0000017673 00000 n 
+0000026991 00000 n 
+0000049930 00000 n 
+trailer
+<<
+/ID 
+[<aca2e4db95c0e4d325b29c156202c3f4><aca2e4db95c0e4d325b29c156202c3f4>]
+% ReportLab generated PDF document -- digest (http://www.reportlab.com)
+
+/Info 12 0 R
+/Root 11 0 R
+/Size 18
+>>
+startxref
+58610
+%%EOF

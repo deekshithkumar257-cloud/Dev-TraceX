@@ -1,0 +1,182 @@
+# TraceX Declarative SOC Detection Rules Registry
+# Supports threshold, unique-value threshold, temporal sequence, novelty, and Sigma-subset rules.
+
+rules:
+  - rule_id: RULE-SEC-001-CANONICAL-PIVOT
+    name: Authentication Failure Cluster Followed by Successful Login & Internal Lateral Movement
+    description: Correlates >= 3 authentication rejections against an account, subsequent accepted login, and internal remote-service connections within bounded windows.
+    rule_type: sequence
+    enabled: true
+    severity: Critical
+    base_risk: 90
+    confidence_reliability: 0.92
+    category: AUTHENTICATION
+    required_fields: [user, host, source_ip, timestamp]
+    time_window_minutes: 30
+    secondary_window_minutes: 60
+    threshold: 3
+    mitre_techniques: ["T1110", "T1078", "T1021"]
+    evidence_requirements:
+      - ">= 3 failed authentication events within 30 minutes for the same user and host"
+      - "Subsequent successful authentication event for the same user within 60 minutes"
+      - "Subsequent internal remote service connection (SSH/SMB/RDP/WinRM) from the primary host"
+    test_scenarios: ["demo_safe_fixture", "SCN-B-SUSPICIOUS-PIVOT", "trace_x_test_30mb"]
+
+  - rule_id: RULE-SEC-002-BRUTE-FORCE
+    name: Repeated Authentication Failures Within Window
+    description: Detects >= 3 authentication failures for the same identity/host within 15 minutes.
+    rule_type: threshold
+    enabled: true
+    severity: High
+    base_risk: 72
+    confidence_reliability: 0.85
+    category: AUTHENTICATION
+    required_fields: [user, timestamp]
+    time_window_minutes: 15
+    threshold: 3
+    mitre_techniques: ["T1110", "T1110.001"]
+    evidence_requirements:
+      - ">= 3 authentication failures matching identical user/host scope within 15 minutes"
+    test_scenarios: ["SCN-A-BENIGN-RETRIES", "SCN-C-SHARED-IP"]
+
+  - rule_id: RULE-SEC-003-DATA-EGRESS-BURST
+    name: Anomalous High-Volume Egress Burst
+    description: Identifies sustained outbound transfer bytes_out >= 20 MB from a single host to a single destination within 30 minutes.
+    rule_type: threshold
+    enabled: true
+    severity: High
+    base_risk: 80
+    confidence_reliability: 0.86
+    category: NETWORK
+    required_fields: [bytes_out, timestamp]
+    time_window_minutes: 30
+    bytes_threshold: 20000000
+    mitre_techniques: ["T1048"]
+    evidence_requirements:
+      - "Cumulative bytes_out >= 20,000,000 bytes scoped per (source entity, destination)"
+    test_scenarios: ["sample_data_exfiltration", "demo_safe_fixture"]
+
+  - rule_id: RULE-SEC-004-PRIVILEGE-ESCALATION
+    name: Elevated Privilege Execution / Sudo Invocation
+    description: Detects structured sudo or privilege elevation telemetry on an endpoint.
+    rule_type: threshold
+    enabled: true
+    severity: Medium
+    base_risk: 65
+    confidence_reliability: 0.82
+    category: SYSTEM
+    required_fields: [category, event_type, timestamp]
+    time_window_minutes: 15
+    threshold: 1
+    mitre_techniques: ["T1548.003"]
+    evidence_requirements:
+      - "SYSTEM category event with structured privilege/sudo action or event_type"
+    test_scenarios: ["demo_safe_fixture", "SCN-E-LOGIN-AND-BACKUP"]
+
+  - rule_id: RULE-SEC-005-OFF-HOURS-ACCESS
+    name: Anomalous Off-Hours Activity Cluster
+    description: Detects >= 2 authentication or system actions per account within a 60-minute cluster between 23:00 and 05:00 UTC.
+    rule_type: sliding_window
+    enabled: true
+    severity: Medium
+    base_risk: 60
+    confidence_reliability: 0.72
+    category: AUTHENTICATION
+    required_fields: [timestamp]
+    time_window_minutes: 60
+    threshold: 2
+    mitre_techniques: ["T1078"]
+    evidence_requirements:
+      - ">= 2 AUTHENTICATION or SYSTEM events for the same user inside a 60-minute UTC off-hours window"
+    test_scenarios: ["off_hours_midnight_utc_wraparound"]
+
+  - rule_id: RULE-DISC-001-PORT-SCAN
+    name: Multi-Port / Multi-Host Network Service Discovery Burst
+    description: Detects a single host/source IP contacting >= 5 distinct destination ports or distinct internal hosts within 10 minutes without merging unrelated sources.
+    rule_type: unique_threshold
+    enabled: true
+    severity: Medium
+    base_risk: 64
+    confidence_reliability: 0.80
+    category: NETWORK
+    required_fields: [source_ip, timestamp]
+    group_by: [host_or_source_ip]
+    unique_field: dest_port_or_host
+    min_unique: 5
+    time_window_minutes: 10
+    mitre_techniques: ["T1046"]
+    evidence_requirements:
+      - "NETWORK telemetry from single origin targeting >= 5 distinct ports or destination hosts within 10 minutes"
+    test_scenarios: ["port_discovery_sweep"]
+
+  - rule_id: RULE-CRED-002-PASSWORD-SPRAY
+    name: Multi-Account Password Spray From Shared Source IP
+    description: Detects >= 5 distinct user accounts failing authentication from the same source IP within 15 minutes (keeps per-user sessions isolated).
+    rule_type: unique_threshold
+    enabled: true
+    severity: High
+    base_risk: 74
+    confidence_reliability: 0.84
+    category: AUTHENTICATION
+    required_fields: [source_ip, user, timestamp]
+    group_by: [source_ip]
+    unique_field: user
+    min_unique: 5
+    time_window_minutes: 15
+    match:
+      category: AUTHENTICATION
+      status: failure
+    mitre_techniques: ["T1110.003"]
+    evidence_requirements:
+      - ">= 5 distinct usernames experiencing failed authentication from one source_ip within 15 minutes"
+    test_scenarios: ["multi_user_password_spray"]
+
+  - rule_id: RULE-EXEC-001-POWERSHELL-ENCODED
+    name: Interactive Scripting / Encoded Command Execution Sequence
+    description: Detects PowerShell or shell interpreter execution with suspicious bypass/hidden flags, optionally paired with prior remote logon when password reset is absent.
+    rule_type: sequence
+    enabled: true
+    severity: Medium
+    base_risk: 66
+    confidence_reliability: 0.78
+    category: SYSTEM
+    required_fields: [host, user, timestamp]
+    time_window_minutes: 20
+    sequence:
+      group_by: [user, host]
+      steps:
+        - name: script_exec
+          category: SYSTEM
+          match_any:
+            raw_log|contains: ["powershell", "-exec bypass", "-enc", "encodedcommand", "/bin/bash -i"]
+          required: true
+        - name: following_network
+          category: NETWORK
+          max_gap_minutes: 15
+          optional: true
+      absent_event:
+        event_type: approved_maintenance
+    mitre_techniques: ["T1059.001"]
+    evidence_requirements:
+      - "Process creation telemetry recording PowerShell/command-line interpreter invocation"
+    test_scenarios: ["powershell_execution_sequence"]
+
+  - rule_id: RULE-NOV-001-FIRST-SEEN-ENTITY
+    name: First-Seen User, Source IP, or User-Host Combination (Novelty Indicator)
+    description: Compares active session entities against prior authentication baseline telemetry when >= 20 baseline auth events exist. Flags informational novelty leads only (never automatically malicious).
+    rule_type: novelty
+    enabled: true
+    severity: Low
+    base_risk: 35
+    confidence_reliability: 0.62
+    category: AUTHENTICATION
+    required_fields: [user, timestamp]
+    time_window_minutes: 60
+    baseline_min_events: 20
+    baseline_min_auth_events: 20
+    baseline_split_ratio: 0.70
+    mitre_techniques: ["T1078"]
+    evidence_requirements:
+      - "Minimum historical baseline of >= 20 earlier verified authentication events prior to active evaluation window"
+      - "Accepted or active session featuring an unseen user, source_ip, host, or (user, host) tuple"
+    test_scenarios: ["novelty_first_seen_device_and_ip", "novelty_insufficient_baseline"]

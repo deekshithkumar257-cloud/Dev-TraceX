@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-11-27T05:38:16.740999+00:00Z",
+  "all_passed": true,
+  "elapsed_seconds": 5.25,
+  "total_tests": 20,
+  "results": [
+    {
+      "test": "Liveness Probe (200 OK)",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Readiness Probe (DB connected & schema verified)",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Scenario SCN-A-BENIGN-RETRIES Reconciliation",
+      "status": "PASS",
+      "details": "Events: 3/3, Alerts: 0/0"
+    },
+    {
+      "test": "Scenario SCN-B-SUSPICIOUS-PIVOT Reconciliation",
+      "status": "PASS",
+      "details": "Events: 6/6, Alerts: 1/1"
+    },
+    {
+      "test": "Scenario SCN-C-SHARED-IP Reconciliation",
+      "status": "PASS",
+      "details": "Events: 3/3, Alerts: 0/0"
+    },
+    {
+      "test": "Scenario SCN-D-OVERLAPPING-SESSIONS Reconciliation",
+      "status": "PASS",
+      "details": "Events: 3/3, Alerts: 0/0"
+    },
+    {
+      "test": "Scenario SCN-E-LOGIN-AND-BACKUP Reconciliation",
+      "status": "PASS",
+      "details": "Events: 2/2, Alerts: 0/0"
+    },
+    {
+      "test": "Scenario SCN-F-PARALLEL-BRANCHES Reconciliation",
+      "status": "PASS",
+      "details": "Events: 6/6, Alerts: 1/1"
+    },
+    {
+      "test": "Scenario SCN-G-MISSING-TELEMETRY Reconciliation",
+      "status": "PASS",
+      "details": "Events: 3/3, Alerts: 1/1"
+    },
+    {
+      "test": "Scenario SCN-H-TIMEZONE-OFFSETS Reconciliation",
+      "status": "PASS",
+      "details": "Events: 2/2, Alerts: 0/0"
+    },
+    {
+      "test": "Scenario SCN-I-IMPORT-RETRY Reconciliation",
+      "status": "PASS",
+      "details": "Events: 3/3, Alerts: 1/1"
+    },
+    {
+      "test": "Scenario SCN-J-BACKGROUND-NOISE Reconciliation",
+      "status": "PASS",
+      "details": "Events: 53/53, Alerts: 1/1"
+    },
+    {
+      "test": "Scenario SCN-K-UNSAFE-INPUT Reconciliation",
+      "status": "PASS",
+      "details": "Events: 2/2, Alerts: 0/0"
+    },
+    {
+      "test": "Traceback Graph (Truthful nodes, correct destination)",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Transaction Rollback on Malformed Record",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Reimport Idempotency (ON CONFLICT DO UPDATE)",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Consistent Database Backup Created",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Restoration Verification (Row parity)",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "Forensic PDF Report Generation",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "test": "CSV Formula Injection Protection",
+      "status": "PASS",
+      "details": ""
+    }
+  ]
+}

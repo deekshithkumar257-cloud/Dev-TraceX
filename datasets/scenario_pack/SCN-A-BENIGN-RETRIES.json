@@ -1,0 +1,47 @@
+[
+  {
+    "id": "scn-a-01",
+    "timestamp": "2026-11-20T08:00:10Z",
+    "category": "AUTHENTICATION",
+    "event_type": "failed_login",
+    "user": "alice.smith",
+    "source_ip": "10.0.1.25",
+    "host": "WORKSTATION-A",
+    "dest_host": "AUTH-SRV",
+    "port": 443,
+    "action": "failed",
+    "severity_score": 4.0,
+    "status": "failure",
+    "raw_log": "sshd: Failed password for alice.smith from 10.0.1.25 [Typo attempt 1]"
+  },
+  {
+    "id": "scn-a-02",
+    "timestamp": "2026-11-20T08:00:30Z",
+    "category": "AUTHENTICATION",
+    "event_type": "failed_login",
+    "user": "alice.smith",
+    "source_ip": "10.0.1.25",
+    "host": "WORKSTATION-A",
+    "dest_host": "AUTH-SRV",
+    "port": 443,
+    "action": "failed",
+    "severity_score": 4.0,
+    "status": "failure",
+    "raw_log": "sshd: Failed password for alice.smith from 10.0.1.25 [Typo attempt 2]"
+  },
+  {
+    "id": "scn-a-03",
+    "timestamp": "2026-11-20T08:01:00Z",
+    "category": "AUTHENTICATION",
+    "event_type": "successful_login",
+    "user": "alice.smith",
+    "source_ip": "10.0.1.25",
+    "host": "WORKSTATION-A",
+    "dest_host": "AUTH-SRV",
+    "port": 443,
+    "action": "success",
+    "severity_score": 2.0,
+    "status": "success",
+    "raw_log": "sshd: Accepted password for alice.smith from 10.0.1.25"
+  }
+]

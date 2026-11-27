@@ -1,0 +1,33 @@
+[
+  {
+    "id": "scn-e-01",
+    "timestamp": "2026-11-20T12:00:00Z",
+    "category": "AUTHENTICATION",
+    "event_type": "successful_login",
+    "user": "john.doe",
+    "source_ip": "10.0.1.15",
+    "host": "WS-JOHN",
+    "dest_host": "AUTH-SRV",
+    "action": "success",
+    "severity_score": 2.0,
+    "status": "success",
+    "raw_log": "Accepted login for john.doe"
+  },
+  {
+    "id": "scn-e-02",
+    "timestamp": "2026-11-20T12:02:00Z",
+    "category": "NETWORK",
+    "event_type": "scheduled_backup",
+    "user": "svc_backup",
+    "source_ip": "10.0.0.5",
+    "dest_ip": "10.0.0.99",
+    "host": "BACKUP-NODE",
+    "dest_host": "STORAGE-SAN",
+    "port": 22,
+    "bytes_out": 500000,
+    "action": "success",
+    "severity_score": 2.0,
+    "status": "success",
+    "raw_log": "Automated SAN sync via svc_backup"
+  }
+]

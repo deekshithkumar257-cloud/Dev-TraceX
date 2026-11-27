@@ -1,0 +1,44 @@
+[
+  {
+    "id": "scn-c-01",
+    "timestamp": "2026-11-20T10:00:00Z",
+    "category": "AUTHENTICATION",
+    "event_type": "failed_login",
+    "user": "dev_user_1",
+    "source_ip": "198.51.100.99",
+    "host": "VPN-GW-01",
+    "dest_host": "AUTH-SRV",
+    "action": "failed",
+    "severity_score": 4.5,
+    "status": "failure",
+    "raw_log": "VPN auth fail dev_user_1"
+  },
+  {
+    "id": "scn-c-02",
+    "timestamp": "2026-11-20T10:01:00Z",
+    "category": "AUTHENTICATION",
+    "event_type": "failed_login",
+    "user": "dev_user_2",
+    "source_ip": "198.51.100.99",
+    "host": "VPN-GW-01",
+    "dest_host": "AUTH-SRV",
+    "action": "failed",
+    "severity_score": 4.5,
+    "status": "failure",
+    "raw_log": "VPN auth fail dev_user_2"
+  },
+  {
+    "id": "scn-c-03",
+    "timestamp": "2026-11-20T10:02:00Z",
+    "category": "AUTHENTICATION",
+    "event_type": "successful_login",
+    "user": "dev_user_3",
+    "source_ip": "198.51.100.99",
+    "host": "VPN-GW-01",
+    "dest_host": "AUTH-SRV",
+    "action": "success",
+    "severity_score": 2.0,
+    "status": "success",
+    "raw_log": "VPN auth accept dev_user_3"
+  }
+]

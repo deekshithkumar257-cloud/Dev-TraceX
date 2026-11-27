@@ -1,0 +1,125 @@
+{
+  "SCN-A-BENIGN-RETRIES": {
+    "scenario_id": "SCN-A-BENIGN-RETRIES",
+    "purpose": "Verify sub-threshold password typos (2 failures) followed by legitimate login do not trigger false critical alerts.",
+    "expected_event_count": 3,
+    "expected_alerts_count": 0,
+    "expected_alert_rules": [],
+    "forbidden_alert_rules": [
+      "RULE-SEC-001-CANONICAL-PIVOT",
+      "RULE-SEC-002-BRUTE-FORCE"
+    ],
+    "known_malicious_intent": false,
+    "file": "SCN-A-BENIGN-RETRIES.json"
+  },
+  "SCN-B-SUSPICIOUS-PIVOT": {
+    "scenario_id": "SCN-B-SUSPICIOUS-PIVOT",
+    "purpose": "Verify authentication brute force progressing to accepted session and internal traversal.",
+    "expected_event_count": 6,
+    "expected_alerts_count": 1,
+    "expected_alert_rules": [
+      "RULE-SEC-001-CANONICAL-PIVOT"
+    ],
+    "expected_primary_user": "t.vance",
+    "expected_primary_host": "WS-REMOTE-01",
+    "expected_targeted_hosts": [
+      "FINANCE-DB"
+    ],
+    "known_malicious_intent": true,
+    "file": "SCN-B-SUSPICIOUS-PIVOT.json"
+  },
+  "SCN-C-SHARED-IP": {
+    "scenario_id": "SCN-C-SHARED-IP",
+    "purpose": "Verify shared IP does not falsely merge distinct accounts into a single brute-force compromise alert.",
+    "expected_event_count": 3,
+    "expected_alerts_count": 0,
+    "forbidden_alert_rules": [
+      "RULE-SEC-001-CANONICAL-PIVOT"
+    ],
+    "known_malicious_intent": false,
+    "file": "SCN-C-SHARED-IP.json"
+  },
+  "SCN-D-OVERLAPPING-SESSIONS": {
+    "scenario_id": "SCN-D-OVERLAPPING-SESSIONS",
+    "purpose": "Verify jumpbox events retain per-user attribution without mixing operator_a and operator_b.",
+    "expected_event_count": 3,
+    "expected_alerts_count": 0,
+    "known_malicious_intent": false,
+    "file": "SCN-D-OVERLAPPING-SESSIONS.json"
+  },
+  "SCN-E-LOGIN-AND-BACKUP": {
+    "scenario_id": "SCN-E-LOGIN-AND-BACKUP",
+    "purpose": "Verify scheduled backup initiated by svc_backup is never attributed to john.doe.",
+    "expected_event_count": 2,
+    "expected_alerts_count": 0,
+    "known_malicious_intent": false,
+    "file": "SCN-E-LOGIN-AND-BACKUP.json"
+  },
+  "SCN-F-PARALLEL-BRANCHES": {
+    "scenario_id": "SCN-F-PARALLEL-BRANCHES",
+    "purpose": "Verify Traceback displays parallel destinations (ALPHA, BETA) as branches from MGMT-STATION.",
+    "expected_event_count": 6,
+    "expected_alerts_count": 1,
+    "expected_alert_rules": [
+      "RULE-SEC-001-CANONICAL-PIVOT"
+    ],
+    "expected_targeted_hosts": [
+      "DEST-NODE-ALPHA",
+      "DEST-NODE-BETA"
+    ],
+    "known_malicious_intent": true,
+    "file": "SCN-F-PARALLEL-BRANCHES.json"
+  },
+  "SCN-G-MISSING-TELEMETRY": {
+    "scenario_id": "SCN-G-MISSING-TELEMETRY",
+    "purpose": "Verify missing telemetry does not invent HOST-PRIMARY or fallback IPs in alerts or Traceback.",
+    "expected_event_count": 3,
+    "expected_alerts_count": 1,
+    "expected_alert_rules": [
+      "RULE-SEC-002-BRUTE-FORCE"
+    ],
+    "expected_primary_host": null,
+    "expected_primary_ip": null,
+    "known_malicious_intent": false,
+    "file": "SCN-G-MISSING-TELEMETRY.json"
+  },
+  "SCN-H-TIMEZONE-OFFSETS": {
+    "scenario_id": "SCN-H-TIMEZONE-OFFSETS",
+    "purpose": "Verify mixed timezone offsets and epoch timestamps parse to valid UTC ISO 8601 strings.",
+    "expected_event_count": 2,
+    "expected_alerts_count": 0,
+    "known_malicious_intent": false,
+    "file": "SCN-H-TIMEZONE-OFFSETS.json"
+  },
+  "SCN-I-IMPORT-RETRY": {
+    "scenario_id": "SCN-I-IMPORT-RETRY",
+    "purpose": "Verify repeated submissions with identical event IDs update in-place without duplicating rows or alerts.",
+    "expected_event_count": 3,
+    "expected_alerts_count": 1,
+    "expected_alert_rules": [
+      "RULE-SEC-002-BRUTE-FORCE"
+    ],
+    "known_malicious_intent": false,
+    "file": "SCN-I-IMPORT-RETRY.json"
+  },
+  "SCN-J-BACKGROUND-NOISE": {
+    "scenario_id": "SCN-J-BACKGROUND-NOISE",
+    "purpose": "Verify correct detection of target sequence amidst 50 routine background events.",
+    "expected_event_count": 53,
+    "expected_alerts_count": 1,
+    "expected_alert_rules": [
+      "RULE-SEC-002-BRUTE-FORCE"
+    ],
+    "expected_primary_user": "embedded_target",
+    "known_malicious_intent": true,
+    "file": "SCN-J-BACKGROUND-NOISE.json"
+  },
+  "SCN-K-UNSAFE-INPUT": {
+    "scenario_id": "SCN-K-UNSAFE-INPUT",
+    "purpose": "Verify HTML/CSV formula injection payloads are accepted as raw data without execution or script breakage.",
+    "expected_event_count": 2,
+    "expected_alerts_count": 0,
+    "known_malicious_intent": false,
+    "file": "SCN-K-UNSAFE-INPUT.json"
+  }
+}

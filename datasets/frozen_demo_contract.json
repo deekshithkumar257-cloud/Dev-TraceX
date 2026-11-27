@@ -1,0 +1,84 @@
+{
+  "contract_name": "Trace X Frozen Live Demonstration Contract",
+  "version": "2.5.0",
+  "frozen_date": "2026-11-24",
+  "evaluation_scope": "Deterministic Evidence-First SOC Incident Triage Walkthrough",
+  "trust_boundary": {
+    "data_nature": "Strictly synthetic, deterministic security telemetry records with offline ground truth.",
+    "deployment": "Local standalone single-instance workstation (127.0.0.1:8001 / 127.0.0.1:5174). No external ports exposed.",
+    "epistemic_principle": "Trace X generates hypothesis leads from observed telemetry; it does not claim mathematically infallible proof of compromise. Absence of an alert never establishes total network safety.",
+    "response_actions": "All containment and remediation playbooks operate strictly in SIMULATION mode. No real network tokens or host access keys are modified."
+  },
+  "canonical_demo_dataset": {
+    "file_path": "datasets/demo_safe_fixture.json",
+    "total_events": 16,
+    "categories": {
+      "AUTHENTICATION": 6,
+      "SYSTEM": 4,
+      "NETWORK": 6
+    },
+    "expected_normalization": {
+      "accepted_records": 16,
+      "rejected_records": 0,
+      "timestamps_normalized_utc": 16,
+      "timestamps_unparsed": 0,
+      "timestamps_missing": 0
+    }
+  },
+  "expected_detection_outcomes": {
+    "total_correlated_alerts": 5,
+    "primary_critical_alert": {
+      "rule_id": "RULE-SEC-001-CANONICAL-PIVOT",
+      "severity": "Critical",
+      "primary_user": "m.vasquez",
+      "primary_host": "WORKSTATION-04",
+      "primary_ip": "192.168.1.105",
+      "targeted_hosts": ["FILE-SRV02", "PROD-DB01"],
+      "supporting_event_count": 8,
+      "supporting_event_ids": [
+        "evt-demo-001", "evt-demo-002", "evt-demo-003", "evt-demo-004", "evt-demo-005",
+        "evt-demo-006", "evt-demo-008", "evt-demo-009"
+      ]
+    },
+    "secondary_high_alert": {
+      "rule_id": "RULE-SEC-003-DATA-EGRESS-BURST",
+      "severity": "High",
+      "primary_host": "PROD-DB01",
+      "primary_ip": "10.0.3.10",
+      "targeted_hosts": ["203.0.113.88"],
+      "supporting_event_count": 1,
+      "supporting_event_ids": ["evt-demo-011"]
+    },
+    "supporting_alerts": [
+      {"rule_id": "RULE-SEC-004-PRIVILEGE-ESCALATION", "severity": "Medium", "target_user": "m.vasquez"},
+      {"rule_id": "RULE-SEC-005-OFF-HOURS-ACCESS", "severity": "Medium", "target_user": "m.vasquez"},
+      {"rule_id": "RULE-SEC-005-OFF-HOURS-ACCESS", "severity": "Medium", "target_user": "system"}
+    ]
+  },
+  "isolated_benign_lookalike": {
+    "user": "system",
+    "host": "BACKUP-SRV",
+    "event_id": "evt-demo-012",
+    "invariant": "Scheduled backup must NOT be correlated with or attributed to m.vasquez or WORKSTATION-04."
+  },
+  "missing_evidence_disclosure": {
+    "event_id": "evt-demo-007",
+    "observed_gap": "Process execution command line recorded without endpoint parent process tree provenance.",
+    "epistemic_warning": "Epistemic uncertainty factor applied to transparent risk calculation."
+  },
+  "traceback_topology_expectations": {
+    "nodes": [
+      {"id": "node-source-ip", "label": "Origin IP: 192.168.1.105"},
+      {"id": "node-user", "label": "User: m.vasquez"},
+      {"id": "node-origin-host", "label": "Host: WORKSTATION-04"},
+      {"id": "node-target-0", "label": "Target: FILE-SRV02"},
+      {"id": "node-target-1", "label": "Target: PROD-DB01"}
+    ],
+    "strictly_forbidden_nodes": ["HOST-PRIMARY", "unrecorded IP", "phantom-node"]
+  },
+  "startup_requirements": {
+    "backend_command": "python -m uvicorn main:app --host 127.0.0.1 --port 8001",
+    "frontend_command": "call npm run dev -- --host 127.0.0.1 --port 5174",
+    "launcher_script": "start_eventlens.bat"
+  }
+}
